@@ -1,0 +1,17 @@
+{
+  "znamka": 8,
+  "slabiny": [
+    "Sekce „Kdo bude sedět u stolu?“ (PC buňka 2–3, mobil buňka 3): schéma jednací místnosti, tedy hlavní nápad webu, má na krémovém podkladu bledé linky, světle šedé ikony a popisky kolem 9 px. Na mobilu je skoro nečitelné. Linky a ikony stolu dejte v navy #1D3771, popisky „Protistrana / Vojáček / Vy“ alespoň 12–13 px a schéma na PC zvětšete aspoň na 50 % šířky. Při přepnutí tabu ať se pozice zřetelně animuje, aby schéma nesl obraz, a ne jen dekoraci.",
+    "Sekce „V médiích“ (PC buňka 7): vlevo je velký náhled Snídaně s Novou, vpravo dva drobné náhledy a mezi nimi velká prázdná mezera. Pravý sloupec působí nedodělaně. Pravé položky srovnejte do mřížky, která se výškou kryje s levým náhledem (dvě karty se stejnou výškou obrázku a textem pod ním). Jinak dejte všechny tři náhledy do řady 3× 16:9, protože podklady mají jen 800×450.",
+    "Pás log klientů (PC buňka 8, mobil buňka 12): loga mají nesourodou optickou velikost. Teplárenské sdružení, MPO, Digiteq a Tarpan jsou drobná a bledá, ASSETIO, KB a WOOD naopak těžká. Na mobilu Tarpan visí sám na posledním řádku vlevo. Sjednoťte loga na stejnou optickou výšku (max-height a padding podle poměru stran), převeďte je na jednotnou navy/šedou monochromii a mobilní mřížku dejte 4×4, nebo poslední řádek vycentrujte."
+  ],
+  "zavazne": [],
+  "silne": [
+    "Web má jasný koncept z oboru vyjednávání: schéma stolu s volbou, kdo za ním sedí, a pruhy „první nabídka → dohoda“ u výsledků. Obojí se drží jedné metafory a nejde o šablonu.",
+    "Brand sedí. Logo VO je ostré vlevo v hlavičce, paleta je postavená na navy z loga a portréty jsou sjednocené do navy duotónu, takže i průměrné fotky působí prémiově a jednotně.",
+    "Všechna čísla (+120 %, −40,5 mil. Kč, 14 mld., 10 mld., +35 %, −19,5 %, −46 %, 17 let praxe), reference se jmény, loga a média mají oporu v briefu. Nic není vymyšlené.",
+    "Typografie Hedvig Letters Serif a Schibsted Grotesk má čistou hierarchii a správné háčky. Sekce střídají světlý a béžový podklad, závěrečné CTA je v navy s telefonem a „Popsat situaci“. QA je čisté na všech 6 šířkách a stránka má jen 0,5 MB."
+  ],
+  "verdikt": "Odeslat. Je to vyzrálý světlý editorial s vlastním nápadem z oboru, s brandem klienta a s doloženými čísly, bez závažných vad. Před odesláním stojí za to zesílit schéma stolu a uklidit sekci médií a pás log.",
+  "_hash": "06ce2b0a0a7c29f1b484c72c8c7b3079b176b2f8"
+}
