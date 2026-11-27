@@ -32,18 +32,18 @@
         "pocet_pretekajicich": 0
       }
     },
-    "preneseno_PC_MB": 0.54,
+    "preneseno_PC_MB": 0.55,
     "nejvetsi_obrazek_PC": {
       "kB": 78,
       "url": "http://127.0.0.1:8843/ondrej-vojacek/img/hero-1920.webp"
     },
     "snimku_PC": 9,
-    "preneseno_mobil_MB": 0.57,
+    "preneseno_mobil_MB": 0.58,
     "nejvetsi_obrazek_mobil": {
       "kB": 63,
       "url": "http://127.0.0.1:8843/ondrej-vojacek/img/portret-1200.webp"
     },
-    "snimku_mobil": 13,
+    "snimku_mobil": 14,
     "seo": {
       "title": "Ondřej Vojáček – profesionální vyjednavač a trenér vyjednávání",
       "description": "Profesionální vyjednavač doc. Ing. Ondřej Vojáček, Ph.D. Zastupuje firmy i jednotlivce v obchodních,",

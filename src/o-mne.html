@@ -11,6 +11,10 @@
 {% set ph_foto = 'o-mne.jpg' %}
 {% set ph_alt = 'Ondřej Vojáček' %}
 {% set ph_pozice = '50% 30%' %}
+{% set ph_vedle %}<figure class="vedle-karta vedle-foto">
+  <div class="foto-ram">{{ img('portret.jpg', 'Portrét Ondřeje Vojáčka', sizes='(min-width: 900px) 34vw, 1px', styl='object-position: 50% 22%') }}</div>
+  <figcaption><b>Vyjednavač</b><span>Docent a&nbsp;ekonom. Působil mimo jiné na VŠE v&nbsp;Praze a&nbsp;ČVUT.</span></figcaption>
+</figure>{% endset %}
 {% block obsah %}
 {% include "_podhero.html" %}
 
@@ -62,7 +66,7 @@
 
 <section class="sekce" aria-labelledby="h-pro-vas">
   <div class="wrap pro-vas">
-    <div class="pro-vas-foto">{{ img('portret.jpg', 'Portrét Ondřeje Vojáčka', sizes='(min-width: 900px) 40vw, 100vw') }}</div>
+    <div class="pro-vas-foto">{{ img('vyjednavani.jpg', 'Ondřej Vojáček vysvětluje gestem postup jednání', sizes='(min-width: 900px) 40vw, 100vw', styl='object-position: 50% 35%') }}</div>
     <div class="pro-vas-text">
       <h2 id="h-pro-vas" class="h-velky">Co mohu udělat pro vás</h2>
       <p class="perex">Zastupuji klienty při strategických obchodních a cenových jednáních a při řešení vyhrocených sporů. Zároveň vás na taková jednání dokážu připravit.</p>

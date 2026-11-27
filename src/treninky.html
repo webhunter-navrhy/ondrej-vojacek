@@ -12,6 +12,10 @@
 {% set ph_foto = 'treninky.jpg' %}
 {% set ph_alt = 'Ondřej Vojáček vede trénink vyjednávání před skupinou účastníků' %}
 {% set ph_pozice = '50% 40%' %}
+{% set ph_vedle %}<figure class="vedle-karta vedle-plan">
+  {{ stul('trenink', 'Plánek tréninku: Ondřej Vojáček vede jednání v čele stolu, vy vyjednáváte proti kolegům v roli protistrany.', mobil=false, vstup=true) }}
+  <figcaption><b>Trénink</b><span>Stůl vedu já. Vy vyjednáváte proti kolegům v&nbsp;roli protistrany.</span></figcaption>
+</figure>{% endset %}
 {% block obsah %}
 {% include "_podhero.html" %}
 
@@ -58,7 +62,7 @@
       </div>
     </div>
     <div class="verejny-moduly">
-      <figure class="verejny-plan">
+      <figure class="verejny-plan verejny-plan--mobil">
         {{ stul('trenink', 'Plánek tréninku: Ondřej Vojáček vede jednání, vy vyjednáváte proti kolegům v roli protistrany.', maly=true) }}
         <figcaption>Na tréninku vedu stůl já. Vy vyjednáváte proti kolegům v&nbsp;roli protistrany.</figcaption>
       </figure>

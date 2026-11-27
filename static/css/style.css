@@ -236,15 +236,17 @@ button { font: inherit; color: inherit; }
 .stul .pop { font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; fill: var(--sedy); transition: opacity .4s; }
 .stul .pop-mistnost { fill: var(--navy); opacity: .55; }
 .stul .f text { font-size: 17px; font-weight: 600; fill: var(--inkoust); }
-.stul .f { transition: transform .7s cubic-bezier(.6, 0, .2, 1), opacity .5s; }
-.stul .tvar { transform-box: fill-box; transform-origin: center; transition: transform .7s cubic-bezier(.6, 0, .2, 1); }
+.stul .f { transition: transform .55s cubic-bezier(.22, 1, .36, 1), opacity .4s ease-out; }
+.stul .f-ov { transition-delay: .08s; }
+.stul .tvar { transform-box: fill-box; transform-origin: center; transition: transform .55s cubic-bezier(.22, 1, .36, 1); }
 .stul .f-p .tvar > * { fill: #9AA4BC; transition: fill .4s; }
 .stul .f-vy .tvar > * { fill: var(--modra); }
 .stul .f-ov .tvar > * { fill: var(--navy); }
 .stul .f-t .tvar > * { fill: #7FA3CF; }
 .stul .tvar circle { stroke: var(--papir-3); stroke-width: 3; }
 .stul .f-vy text { fill: var(--modra); }
-.stul .spoj { stroke: var(--modra); stroke-width: 2; opacity: 0; transition: opacity .4s; }
+.stul .spoj { stroke: var(--modra); stroke-width: 2; opacity: 0; transition: opacity .35s ease-out; }
+.stul[data-stav] .spoj { transition-delay: .3s; }
 .stul .spoj-za { stroke-dasharray: 10 8; }
 .stul .spoj-pr { stroke-dasharray: 2 7; stroke-linecap: round; stroke-width: 3; }
 .stul .pop-k, .stul .pop-za, .stul .pop-pr { opacity: 0; }
@@ -701,3 +703,67 @@ button { font: inherit; color: inherit; }
 .loga li { min-width: 0; }
 @media (max-width: 480px) { .loga li { flex-basis: calc((100% - 41px) / 3); } }
 .loga img { max-width: min(128px, 100%); }
+
+/* ---------- plánek: pohyb figur, svislá verze pro mobil ---------- */
+@keyframes zved { 0% { scale: 1; } 40% { scale: 1.18; } 100% { scale: 1; } }
+.stul.pohyb .f-vy .tvar, .stul.pohyb .f-ov .tvar { animation: zved .55s cubic-bezier(.22, 1, .36, 1); }
+.stul.pohyb .f-ov .tvar { animation-delay: .08s; }
+/* příchod dveřmi (úvod podstránek) */
+.js .stul-h[data-vstup] .f-vy, .js .stul-h[data-vstup] .f-ov { transform: translate(560px, 326px); opacity: 0; }
+.js .stul-h[data-vstup] .spoj, .js .stul-h[data-vstup] .pop-za, .js .stul-h[data-vstup] .pop-pr { opacity: 0; }
+
+.stul-v { display: none; }
+.stul-v .f-p1 { transform: translate(120px, 170px); }
+.stul-v .f-p2 { transform: translate(220px, 170px); }
+.stul-v .f-t { transform: translate(220px, 440px); }
+.stul-v[data-stav="za"] .f-ov { transform: translate(170px, 440px); }
+.stul-v[data-stav="za"] .f-vy { transform: translate(404px, 440px); }
+.stul-v[data-stav="bok"] .f-vy { transform: translate(120px, 440px); }
+.stul-v[data-stav="bok"] .f-ov { transform: translate(220px, 440px); }
+.stul-v[data-stav="priprava"] .f-vy { transform: translate(170px, 440px); }
+.stul-v[data-stav="priprava"] .f-ov { transform: translate(404px, 440px); }
+.stul-v[data-stav="trenink"] .f-vy { transform: translate(120px, 440px); }
+.stul-v[data-stav="trenink"] .f-ov { transform: translate(170px, 520px); }
+.stul-v[data-stav="trenink"] .f-ov .tvar { transform: none; }
+.stul-v[data-stav="trenink"] .f-ov text { transform: none; }
+@media (max-width: 560px) {
+  .stul-h:not(.stul--vzdy) { display: none; }
+  .stul-v { display: block; }
+  .stul.stul-v .pop { font-size: 22.5px; letter-spacing: .03em; }
+  .stul.stul-v .f text { font-size: 25px; }
+  .stul.stul-v .pop-mistnost { display: inline; font-size: 22px; }
+  .stul.stul-v .pop-za, .stul.stul-v .pop-pr { display: inline; }
+  .plan-obraz, .verejny-plan, .forma-plan { padding-inline: 10px; }
+}
+
+/* ---------- úvod podstránek: vpravo plánek nebo fotka ---------- */
+.podhero--vedle .podhero-in { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px clamp(40px, 5vw, 88px); align-items: center; }
+.podhero--vedle .podhero-h { font-size: clamp(44px, 5.4vw, 88px); max-width: 13ch; }
+.podhero--vedle .podhero-dole { grid-template-columns: 1fr; gap: 28px; }
+.podhero--vedle .podhero-dole .tlacitka { justify-content: flex-start; }
+.vedle-karta { margin: 0; }
+.vedle-plan { background: var(--papir-3); border: 1px solid var(--cara); border-radius: 6px; padding: clamp(16px, 2vw, 28px); }
+.podhero--vedle:has(.vedle-plan) .podhero-in { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); }
+.vedle-plan .stul .pop { font-size: 18px; }
+.vedle-plan .stul .f text { font-size: 21px; }
+.stul .f text { paint-order: stroke; stroke: var(--papir-3); stroke-width: 6px; stroke-linejoin: round; }
+.stul[data-stav="trenink"] .pop-mistnost { opacity: 0; }
+.vedle-karta figcaption { display: flex; gap: 14px; align-items: baseline; margin-top: 16px; font-size: 16px; line-height: 1.45; color: var(--inkoust); }
+.vedle-karta figcaption b { flex: none; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--modra); }
+.vedle-plan figcaption { border-top: 1px solid var(--cara); padding-top: 14px; }
+.vedle-foto .foto-ram { position: relative; overflow: hidden; border-radius: 4px; background: var(--navy); aspect-ratio: 4 / 5; }
+.vedle-foto .foto-ram img { width: 100%; height: 100%; object-fit: cover; }
+.foto-ton { background: var(--navy); }
+.foto-ton img { filter: grayscale(1) contrast(1.35) brightness(.98); mix-blend-mode: screen; }
+.vedle-foto .foto-stitek { position: absolute; left: 16px; bottom: 16px; background: var(--papir); color: var(--navy); font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding: 7px 11px 6px; border-radius: 3px; }
+@media (max-width: 900px) {
+  .podhero--vedle .podhero-in { display: block; }
+  .podhero--vedle .podhero-h { font-size: clamp(40px, 9vw, 64px); }
+  .podhero-vedle { display: none; }
+}
+@media (min-width: 901px) { .verejny-plan--mobil { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .stul .f, .stul .tvar, .stul .spoj, .stul .pop { transition: none !important; }
+  .stul.pohyb .tvar { animation: none !important; }
+}

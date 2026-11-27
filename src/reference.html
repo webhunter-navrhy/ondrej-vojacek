@@ -10,6 +10,10 @@
 {% set ph_foto = 'reference.jpg' %}
 {% set ph_alt = 'Ondřej Vojáček při jednání' %}
 {% set ph_pozice = '50% 35%' %}
+{% set ph_vedle %}<figure class="vedle-karta vedle-foto">
+  <div class="foto-ram foto-ton">{{ img('media-nova.jpg', 'Ondřej Vojáček jako host ve studiu Snídaně s Novou', sizes='(min-width: 900px) 34vw, 1px', styl='object-position: 62% 40%') }}<span class="foto-stitek" aria-hidden="true">TV Nova</span></div>
+  <figcaption><b>V médiích</b><span>Snídaně s Novou: jak si vyjednat lepší cenu za energie.</span></figcaption>
+</figure>{% endset %}
 {% block obsah %}
 {% include "_podhero.html" %}
 

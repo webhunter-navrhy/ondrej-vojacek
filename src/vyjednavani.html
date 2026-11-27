@@ -11,6 +11,10 @@
 {% set ph_foto = 'vyjednavani.jpg' %}
 {% set ph_alt = 'Ondřej Vojáček vysvětluje gestem postup jednání' %}
 {% set ph_pozice = '50% 35%' %}
+{% set ph_vedle %}<figure class="vedle-karta vedle-plan">
+  {{ stul('za', 'Plánek: u stolu proti protistraně sedí Ondřej Vojáček, vy jste mimo místnost a průběžně dostáváte informace.', mobil=false, vstup=true) }}
+  <figcaption><b>Za vás</b><span>U stolu sedím já. Vy máte čas na svůj byznys a&nbsp;rozhodujete o&nbsp;tom podstatném.</span></figcaption>
+</figure>{% endset %}
 {% block obsah %}
 {% include "_podhero.html" %}
 
