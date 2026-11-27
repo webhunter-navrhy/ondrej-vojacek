@@ -1,0 +1,85 @@
+{% extends "_base.html" %}
+{% set titulek = 'Reference a výsledky z praxe – Ondřej Vojáček' %}
+{% set popis = 'Vybrané výsledky z reálných vyjednávání: +120 % při prodeji podniku, −46 % při nákupu haly, 14 mld. Kč v energetice. Reference klientů a účastníků tréninků.' %}
+{% set cesta = 'reference/' %}
+{% set stranka = 'reference' %}
+{% set o = data.obsah %}
+{% set ph_nadtitul = 'Reference' %}
+{% set ph_h1 = 'Výsledky z&nbsp;praxe' %}
+{% set ph_perex = 'Vybrané dopady z reálných zakázek. Konkrétní detaily sdílím osobně, podle kontextu.' %}
+{% set ph_foto = 'reference.jpg' %}
+{% set ph_alt = 'Ondřej Vojáček při jednání' %}
+{% set ph_pozice = '50% 35%' %}
+{% block obsah %}
+{% include "_podhero.html" %}
+
+<section class="sekce sekce--vysledky" aria-labelledby="h-cisla">
+  <div class="wrap">
+    <div class="hlava-sekce hlava-sekce--radek">
+      <h2 id="h-cisla" class="h-velky">Kde začala první nabídka a kde skončila dohoda</h2>
+      <p class="perex">Každý pruh začíná u první nabídky protistrany a končí u vyjednané dohody. Při prodeji chcete jít nahoru, při nákupu dolů.</p>
+    </div>
+    {% include "_kotvy.html" %}
+  </div>
+</section>
+
+<section class="sekce sekce--uzka" aria-labelledby="h-dalsi-cisla">
+  <div class="wrap">
+    <h2 id="h-dalsi-cisla" class="h-stredni">Další čísla z&nbsp;reálných zakázek</h2>
+    <ul class="cisla cisla--vsechna" role="list">
+      {% for c in o.cisla %}
+      <li><span class="cislo">{{ c.hodnota }}</span><span class="cislo-co">{{ c.co }}</span><span class="cislo-pozn">{{ c.pozn }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="sekce sekce--papir2" aria-labelledby="h-vyjednaval">
+  <div class="wrap vyjednaval">
+    <div>
+      <h2 id="h-vyjednaval" class="h-velky">Co jsem vyjednával</h2>
+      <h3 class="h-maly">Pro koho</h3>
+      <ul class="pro-koho" role="list">
+        <li>Desítky českých firem s mezinárodní působností</li>
+        <li>Ministerstva a veřejné instituce v ČR</li>
+        <li>Podnikatelé a soukromé osoby v obtížné situaci</li>
+      </ul>
+    </div>
+    <ol class="pripady" role="list">
+      {% for p in o.pripady %}<li>{{ p }}</li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="sekce" aria-labelledby="h-citace" data-filtr>
+  <div class="wrap">
+    <div class="hlava-sekce hlava-sekce--radek">
+      <h2 id="h-citace" class="h-velky">Co říkají klienti a&nbsp;účastníci</h2>
+      <div class="filtr" role="group" aria-label="Zobrazit reference">
+        <button type="button" aria-pressed="true" data-typ="vse">Všechny <span>{{ o.citace|length }}</span></button>
+        <button type="button" aria-pressed="false" data-typ="jednani">Z jednání <span>{{ o.citace|rejectattr('typ','equalto','trénink')|list|length }}</span></button>
+        <button type="button" aria-pressed="false" data-typ="trenink">Z tréninků <span>{{ o.citace|selectattr('typ','equalto','trénink')|list|length }}</span></button>
+      </div>
+    </div>
+    <div class="citace">
+      {% for c in o.citace %}
+      <figure class="ref{% if c.text|length > 160 %} ref--dlouha{% endif %}" data-typ="{{ 'trenink' if c.typ == 'trénink' else 'jednani' }}">
+        <blockquote><p>„{{ c.text }}“</p></blockquote>
+        <figcaption><strong>{{ c.jmeno }}</strong><span>{{ c.role }}</span><span class="ref-typ">{{ 'trénink' if c.typ == 'trénink' else 'u jednacího stolu' }}</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--papir2 sekce--uzka" aria-labelledby="h-loga">
+  <div class="wrap">
+    <h2 id="h-loga" class="h-stredni">Pro koho jsem pracoval</h2>
+    {% include "_loga.html" %}
+  </div>
+</section>
+
+{% set cta_nadpis = 'Řešíte podobnou situaci?' %}
+{% set cta_text = 'Popište mi ji. Navrhnu, jak postupovat.' %}
+{% include "_cta.html" %}
+{% endblock %}

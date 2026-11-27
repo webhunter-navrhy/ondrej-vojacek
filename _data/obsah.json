@@ -1,0 +1,434 @@
+{
+ "formy": [
+  {
+   "id": "za",
+   "tab": "Za vás",
+   "nazev": "Vyjednávám za vás",
+   "text": "Převezmu plnou zodpovědnost za proces vyjednávání, vytvořím taktický odstup a vyjednávání vedu za vás.",
+   "kdy": "Když potřebujete odclonit emoce, vytvořit odstup od protistrany nebo naplno využít sílu profesionálního vyjednavače.",
+   "stul": "U stolu sedím já. Vy zůstáváte mimo místnost a máte čas na svůj byznys.",
+   "odkaz": "vyjednavani",
+   "kotva": "#za-vas",
+   "odkaz_text": "Jak zastupuji klienty"
+  },
+  {
+   "id": "bok",
+   "tab": "Po vašem boku",
+   "nazev": "Vyjednávám po vašem boku",
+   "text": "Sedím u jednacího stolu s vámi jako taktický poradce a partner. V klíčových momentech převezmu iniciativu.",
+   "kdy": "Když znáte svůj produkt a obor nejlépe vy a k tomu potřebujete profesionální vyjednávací strategii.",
+   "stul": "U stolu sedíme oba. Vy přinášíte znalost věci, já vedu strategii.",
+   "odkaz": "vyjednavani",
+   "kotva": "#po-boku",
+   "odkaz_text": "Jak to u stolu funguje"
+  },
+  {
+   "id": "priprava",
+   "tab": "Připravím vás",
+   "nazev": "Připravím vás na vyjednávání",
+   "text": "Společně rozebereme situaci, vytvoříme robustní strategii včetně BATNA a natrénujeme argumentaci. Za jednací stůl usednete s mou tichou podporou.",
+   "kdy": "Když chcete jednat sami, ale přijít připravení: se strategií, scénáři a taktikou, se kterou převezmete kontrolu.",
+   "stul": "U stolu sedíte vy. Já stojím za přípravou a jsem k dispozici v zákulisí.",
+   "odkaz": "vyjednavani",
+   "kotva": "#pripravim-vas",
+   "odkaz_text": "Co obnáší příprava"
+  },
+  {
+   "id": "trenink",
+   "tab": "Trénink",
+   "nazev": "Tréninky ve vyjednávání",
+   "text": "Vedu tréninky pro firmy i jednotlivce postavené na postupech Harvardu a FBI. Budete umět číst protistranu, odhalit její skutečné zájmy a řídit jednání až k cíli.",
+   "kdy": "Když chcete, aby lepší výsledek nebyl výjimkou, ale standardem celého týmu.",
+   "stul": "U stolu sedí váš tým ve dvojicích. Já vedu simulace a hned je rozebíráme.",
+   "odkaz": "treninky",
+   "kotva": "",
+   "odkaz_text": "Prohlédnout tréninky"
+  }
+ ],
+ "kotvy": [
+  {
+   "co": "Prodej podniku",
+   "zmena": "+120 %",
+   "pomer": 2.2,
+   "pozn": "navýšení ceny oproti první nabídce"
+  },
+  {
+   "co": "Prodej pozemku v perimetru Prahy",
+   "zmena": "+35 %",
+   "pomer": 1.35,
+   "pozn": "navýšení ceny"
+  },
+  {
+   "co": "Pronájem průmyslových objektů",
+   "zmena": "−19,5 %",
+   "pomer": 0.805,
+   "pozn": "úprava desetiletých pronájmů"
+  },
+  {
+   "co": "Nákup průmyslové haly",
+   "zmena": "−46 %",
+   "pomer": 0.54,
+   "pozn": "vyjednaná sleva 13,5 mil. Kč pro klienta"
+  }
+ ],
+ "cisla": [
+  {
+   "hodnota": "−40,5 mil. Kč",
+   "co": "Nákup nemovitosti",
+   "pozn": "úspora při akvizici"
+  },
+  {
+   "hodnota": "14 mld. Kč",
+   "co": "Regulace v energetice",
+   "pozn": "úspory pro českou elektroenergetiku"
+  },
+  {
+   "hodnota": "10 mld. Kč",
+   "co": "Dotační prostředky",
+   "pozn": "udrženo v ČR při jednání s Evropskou komisí"
+  },
+  {
+   "hodnota": "+15 mil. Kč p. a.",
+   "co": "Nové podmínky pro zákazníka",
+   "pozn": "navýšení zisku"
+  },
+  {
+   "hodnota": "−1,1 mil. Kč",
+   "co": "Nákup technologie",
+   "pozn": "úspora při nákupu"
+  }
+ ],
+ "pripady": [
+  "Kontrakt s odběratelem v hodnotě 150 milionů Kč p. a.",
+  "Výjimky pro českou energetiku z evropských regulací v řádu miliard",
+  "Spor o navýšení kupní ceny za úspěšný patent",
+  "Cenová vyjednávání v řádech vyšších desítek milionů",
+  "Udržení dotačních prostředků v ČR s Evropskou komisí (10 mld.)",
+  "Klíčový kontrakt s dodavatelem v hodnotě 230 mil. Kč p. a.",
+  "Odkoupení minoritního podílu ve firmě od zablokovaných společníků (v hodnotě 32 mil. Kč)",
+  "Prodej střední firmy s mezinárodním kapitálem na českém trhu (v hodnotě 24 mil. Kč)",
+  "Vyřešení konfliktu ohledně vlastnictví dokončeného developerského projektu",
+  "Získání souhlasu se stavbou průmyslového objektu od zablokovaných sousedů",
+  "Prodej pozemku v perimetru Prahy (navýšení ceny o 35 %)",
+  "Nákup průmyslové haly se slevou 46 % (vyjednaných 13,5 mil. Kč pro klienta)"
+ ],
+ "citace": [
+  {
+   "text": "Profesionální zastoupení při nákupu firmy. Výsledná cena překonala naše očekávání o desítky procent.",
+   "jmeno": "Václav Heřman",
+   "role": "spolumajitel firmy, Motorservis Lety",
+   "typ": "zastoupení"
+  },
+  {
+   "text": "Ondřej je pro mě synonymum pro profesionalitu, nezdolnost, trpělivost a neústupnost. Přinesl mi vynikající výsledek.",
+   "jmeno": "Robert Kadlec",
+   "role": "Founder, Merebit Foundation",
+   "typ": "zastoupení"
+  },
+  {
+   "text": "Trénink změnil přístup celého obchodního týmu. Simulace, rozbory, okamžitá použitelnost. Určitě jsme se neviděli naposledy.",
+   "jmeno": "Zdeněk Havelka",
+   "role": "Senior Category Manager, Lagardère",
+   "typ": "trénink"
+  },
+  {
+   "text": "Ondřej Vojáček nám opakovaně pomohl najít řešení složitých problémů, do kterých se energetika díky evropské regulaci dostala, a tato řešení vyjednat na úrovni státní správy.",
+   "jmeno": "Martin Hájek",
+   "role": "ředitel výkonného pracoviště Teplárenského sdružení ČR",
+   "typ": "zastoupení"
+  },
+  {
+   "text": "Neuvěřil bych, jak se mi za pouhé 2 dny může změnit představa o tom, co a jak příště při jednání dělat.",
+   "jmeno": "Jan Vacek",
+   "role": "Area manager, Digiteq Automotive",
+   "typ": "trénink"
+  },
+  {
+   "text": "Jeden z mála kurzů soft-skills zaměření, u kterého jsem zažil viditelný a významný nárůst v dovednostech už po 2 dnech tréninku.",
+   "jmeno": "Patrik Nový",
+   "role": "Director, KB SmartSolutions + FinTech + Crypto/Blockchain",
+   "typ": "trénink"
+  },
+  {
+   "text": "V prosinci naše obchodní oddělení absolvovalo 2denní trénink vyjednávání a i přes náročnost tréninku jsme si nakonec přidali třetí den tréninku.",
+   "jmeno": "Markéta Častková",
+   "role": "Category Manager, Lagardère Travel Retail",
+   "typ": "trénink"
+  },
+  {
+   "text": "Obrovský přesah a zaměření na detail. Vyjednávám denně, mám za sebou velké dealy, přesto si odnáším citelnou inspiraci. Určitě to nebyl poslední trénink s Ondřejem.",
+   "jmeno": "Ondřej Křivanec",
+   "role": "Executive Director, Fidurock",
+   "typ": "trénink"
+  },
+  {
+   "text": "Kurz předčil v dobrém všechna má očekávání, a to jak co do znalostí, tak na nácvik vyjednávání, přestože to byl můj už několikerý kurz vyjednávání.",
+   "jmeno": "Martin Klíma",
+   "role": "jednatel, E.ON Drive Infrastructure CZ s.r.o.",
+   "typ": "trénink"
+  },
+  {
+   "text": "Ondřej Vojáček je profesionál v oboru, který má zájem o klienta vždy na prvním místě. Měl jsem možnost s ním opakovaně sedět u jednacího stolu, proto vím, že jako vyjednavač má tah na branku, každému projektu se věnuje naplno a díky svým zkušenostem vám pomůže dosáhnout cíle. Jeho výcviky vyjednávání jsou interaktivní, praktické, a proto účastníkům pomáhají přenést nabyté znalosti do praxe.",
+   "jmeno": "Vít Prokůpek",
+   "role": "vyjednavač, odborník na psychologii ovlivňování",
+   "typ": "u stolu"
+  }
+ ],
+ "media": [
+  {
+   "porad": "Snídaně s Novou",
+   "kde": "TV Nova",
+   "kdy": "červen 2026",
+   "tema": "Jak si vyjednat lepší cenu za energie",
+   "url": "https://tn.nova.cz/zpravodajstvi/clanek/649389-stare-smlouvy-zerou-penize-expert-poradil-jak-si-vyjednat-lepsi-cenu-ze-energie",
+   "img": "media-nova.jpg",
+   "alt": "Ondřej Vojáček jako host ve studiu Snídaně s Novou"
+  },
+  {
+   "porad": "Nastartujme Česko",
+   "kde": "TN Live",
+   "kdy": "2026",
+   "tema": "Vyjednávání s dodavatelem energií a úspory domácnosti",
+   "url": "https://www.facebook.com/watch/?v=2421705235019777",
+   "img": "media-tn.jpg",
+   "alt": "Ondřej Vojáček v pořadu Nastartujme Česko"
+  },
+  {
+   "porad": "Tajemství profi vyjednavače",
+   "kde": "YouTube podcast",
+   "kdy": "červen 2026",
+   "tema": "Získejte v životě i byznysu to, co chcete, bez hádek a kompromisů",
+   "url": "https://www.youtube.com/watch?v=B4xA6e3Ub4k",
+   "img": "media-podcast.jpg",
+   "alt": "Ondřej Vojáček jako host podcastu na YouTube"
+  }
+ ],
+ "oblasti": [
+  {
+   "nazev": "Obchodní vyjednávání a kontrakty",
+   "text": "Vedl jsem a strategicky připravoval klíčová obchodní jednání s důrazem na maximální výsledek a nastavení dlouhodobě fungujících vztahů. Řešil jsem situace od nových podmínek u klíčových kontraktů s dodavateli a zákazníky po prodeje firem a vstup investorů.",
+   "pripady": [
+    "Vyjednání klíčových smluv s partnery, dodavateli a zákazníky",
+    "Vstup investora, nastavování ceny a dalších podmínek",
+    "Vyjednávání o prodeji nebo nákupu firmy",
+    "Expanze na zahraniční trhy"
+   ],
+   "klienti": "CEO, majitelé firem, obchodní ředitelé, soukromé osoby"
+  },
+  {
+   "nazev": "Vyjednávání o ceně a ochrana marže",
+   "text": "Vyjednávám tak, abych ochránil vaše zájmy, když čelíte tlaku na snížení cen od protistrany nebo potřebujete zdražit vlastní služby. Připravíme strategii a dosáhneme požadovaného výsledku. Ochráníme přitom i obchodní vztahy. Pomohu vám také dosáhnout lepší ceny při nákupu nebo prodeji nemovitosti.",
+   "pripady": [
+    "Zaměstnanci a management podléhali tlaku na slevy a přicházeli o část marží",
+    "Vyjednávání o úsporách na klíčových kontraktech u hlavních dodavatelů",
+    "Navýšení cen u stálých klientů a zákazníků",
+    "Vyjednávání o lepší ceně při nákupu nebo prodeji nemovitosti"
+   ],
+   "klienti": "majitelé, obchodní týmy, CEO, CFO, management, soukromé osoby"
+  },
+  {
+   "nazev": "Řešení sporů a krizové vyjednávání",
+   "text": "Vstoupím do vyjednávání, když komunikace uvízne na mrtvém bodě, hrozí eskalace k soudu nebo nemáte čas věc efektivně a systematicky řešit. Zklidním emoce, změním dynamiku sporu a najdu řešení, které ušetří čas i peníze.",
+   "pripady": [
+    "Spory se zákazníky a dodavateli",
+    "Získání souhlasů a odblokování projektů",
+    "Rozchod a neshody společníků ve firmě",
+    "Udržení projektů při ohrožení financování",
+    "Krizová jednání pod extrémním časovým tlakem"
+   ],
+   "klienti": "firmy i jednotlivci v obtížné obchodní nebo životní situaci, management, právní oddělení"
+  }
+ ],
+ "pusobil": [
+  "Czech Coal a. s.",
+  "PricewaterhouseCoopers ČR",
+  "CERGE-EI",
+  "IREAS",
+  "ČEZ",
+  "Teplárenské sdružení ČR",
+  "NCEU",
+  "Vysoká škola ekonomická v Praze",
+  "ČVUT Fakulta strojní"
+ ],
+ "publikace": [
+  {
+   "zurnal": "Journal of Cleaner Production",
+   "if": "11,1",
+   "url": "https://doi.org/10.1016/j.jclepro.2022.131600"
+  },
+  {
+   "zurnal": "Renewable and Sustainable Energy Reviews",
+   "if": "16,3",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S1364032117310596"
+  },
+  {
+   "zurnal": "Water and Environment Journal",
+   "if": "1,8",
+   "url": "https://doi.org/10.1111/wej.12217"
+  }
+ ],
+ "firemni": [
+  {
+   "nazev": "Strategie a psychologie ve vyjednávání",
+   "stitek": "Pro všechny situace · nejoblíbenější",
+   "delka": "2–3 dny",
+   "cena": "od 146 000 Kč",
+   "text": "Komplexní trénink, který spojuje tvrdou praxi s metodami Harvardu, FBI a psychologií ovlivňování. Naučíte se číst protistranu, odhalit její skutečné zájmy a řídit jednání až k vašemu cíli.",
+   "moduly": [
+    "Příprava a strategie",
+    "Psychologie vyjednávání",
+    "Metody vyjednávání a taktiky",
+    "Simulace a rozbory"
+   ],
+   "body": [
+    "Analýza protistrany a identifikace skutečných zájmů",
+    "Heuristiky, kognitivní biasy a práce s emocemi",
+    "Obrana proti tvrdým taktikám, nátlaku a manipulaci",
+    "Simulace na míru vašemu oboru"
+   ]
+  },
+  {
+   "nazev": "Cenová jednání a obrana proti tlaku",
+   "stitek": "Zvýšení marží a zisku",
+   "delka": "2–3 dny",
+   "cena": "od 137 000 Kč",
+   "text": "Pro týmy, které nechávají peníze na stole, protože neumí čelit tlaku na slevy. Jak obstát v napjatém cenovém jednání, prosadit svou cenu a přitom udržet dlouhodobé vztahy.",
+   "moduly": [
+    "Cenová příprava a cenový návrh",
+    "Kotvení a framing",
+    "Řízení ústupků",
+    "Zaměření simulací"
+   ],
+   "body": [
+    "Jak a kdy navrhovat cenu, jak reagovat na protinávrh",
+    "Jak ovlivnit vnímání ceny dříve, než padne první číslo",
+    "10 zásad profesionálního ústupku včetně nácviku",
+    "Jak získat zákazníky jinak než slevou"
+   ]
+  },
+  {
+   "nazev": "Strategické a krizové vyjednávání pro management",
+   "stitek": "Tlak a konflikty",
+   "delka": "1–2 dny",
+   "cena": "od 144 000 Kč",
+   "text": "Pro lídry, kteří řeší patové situace a jednání s obtížnými partnery. Taktiky FBI, harvardské principy a systemický výcvik: jak přerámovat zablokovanou situaci a postavit protistraně „zlatý most“ k dohodě.",
+   "moduly": [
+    "Mentální odstup a příprava",
+    "Deeskalace a FBI empatie",
+    "Změna hry a přerámování",
+    "Zlatý most k dohodě (simulace)"
+   ],
+   "body": [
+    "Technika „odchodu na balkón“ a ovládnutí ega a stresu",
+    "Taktická empatie: zrcadlení a kalibrované otázky",
+    "Práce s BATNA jako skrytou silou a tvorba páky",
+    "Zvládání ultimát typu „ber, nebo nech ležet“"
+   ]
+  }
+ ],
+ "verejny_moduly": [
+  {
+   "nazev": "Příprava a strategie",
+   "body": [
+    "Příprava na vyjednávání krok za krokem, analýza protistrany, stanovení cílů",
+    "Tvorba robustní strategie pro složitá a komplikovaná jednání",
+    "Identifikace skutečných zájmů skrytých za pozicí protistrany",
+    "Systém a psychologie ústupků: jak správně reagovat na protinávrh",
+    "Kdy a jak si vybudovat vyjednávací „páku“ a ovládnout stůl",
+    "Tvrdé poziční vyjednávání a obrana proti němu"
+   ]
+  },
+  {
+   "nazev": "Psychologie vyjednávání",
+   "body": [
+    "Meze lidské racionality a fungování naší mysli, systém rychlý a pomalý",
+    "Základní heuristiky a kognitivní biasy a jejich využití k dosažení dohod",
+    "Práce s emocemi a jejich využití za jednacím stolem",
+    "Ohýbání reality, kotvení a konfirmační zkreslení v praxi",
+    "Psychologie ústupků: proč zbytečně ustupujeme a jak se tomu vyhnout",
+    "Čtení informací „mezi řádky“ a dalších neverbálních signálů protistrany"
+   ]
+  },
+  {
+   "nazev": "Metody vyjednávání a taktiky",
+   "body": [
+    "Obrana proti tvrdým taktikám, nátlaku a manipulaci",
+    "Techniky FBI a Harvardu pro překonání patových situací",
+    "Způsoby vyjednávání s lidmi, kteří zdánlivě vyjednávat nechtějí",
+    "Zvládání agresivity a osobních útoků s nadhledem a klidem",
+    "Principiální vyjednávání: jak zarámovat situaci ve svůj prospěch",
+    "Technika svěráku, fait accompli, zvládání slepých uliček a další techniky"
+   ]
+  },
+  {
+   "nazev": "Simulace a rozbory",
+   "body": [
+    "Intenzivní role-play a trénink reálných situací v byznysu i každodenním životě",
+    "Simulace na míru vašemu oboru a tématům, která vás pálí",
+    "Detailní rozbor vašeho postupu",
+    "Formulace účinnější strategie a doporučení pro vaše příští vyjednávání",
+    "Testování vašich reakcí pod tlakem a s omezenými informacemi"
+   ]
+  }
+ ],
+ "terminy": [
+  {
+   "data": "13. 1. + 21. 1. + 25. 2. 2027",
+   "misto": "Praha a blízké okolí",
+   "stav": "Volná 2 místa"
+  },
+  {
+   "data": "16. 3. + 23. 3. + 27. 4. 2027",
+   "misto": "Praha a blízké okolí",
+   "stav": "Otevřeno"
+  }
+ ],
+ "naucite": [
+  "Efektivně jednat s obtížnými lidmi",
+  "Čelit tlaku, manipulaci a námitkám",
+  "Dosáhnout lepší ceny jako kupující i prodávající",
+  "Jednat efektivně pod tlakem",
+  "Zbytečně neustupovat a odnést si maximum",
+  "Vyjednávat podle zásad Harvardu, FBI a Yale University"
+ ],
+ "faq": [
+  {
+   "q": "Pro koho jsou tréninky určené?",
+   "a": "Pro každého, kdo vyjednává a chce lepší výsledky: obchodníky, nákupčí, manažery, právníky, podnikatele i jednotlivce."
+  },
+  {
+   "q": "Proč tolik simulací?",
+   "a": "Vyjednávání je dovednost. Buduje se opakovanou praxí pod tlakem. Simulace jsou nejúčinnější cesta k reálnému posunu."
+  },
+  {
+   "q": "Dá se trénink přizpůsobit našemu oboru?",
+   "a": "Ano. Obsah, simulace i rozbory přizpůsobuji odvětví, rolím a typickým situacím klienta."
+  },
+  {
+   "q": "Kolik lidí může být na tréninku?",
+   "a": "Optimální skupina je 5–10 účastníků. Simulace vyžadují aktivní zapojení každého."
+  },
+  {
+   "q": "V čem se liší od jiných kurzů vyjednávání?",
+   "a": "Učím vyjednávání jako disciplínu: s jasnou strukturou, důrazem na simulace a měřitelným posunem v dovednostech."
+  }
+ ],
+ "individualni_moduly": [
+  {
+   "nazev": "Rozbor situace a audit",
+   "body": "Jak vyjednáváte vy: vaše silná a slabá místa a jak silná místa využít jako taktickou výhodu."
+  },
+  {
+   "nazev": "Strategie a scénáře",
+   "body": "Robustní strategie pro složitá vyjednávání, skutečné zájmy za pozicí protistrany, obrana proti tvrdému pozičnímu vyjednávání."
+  },
+  {
+   "nazev": "Simulace klíčových momentů",
+   "body": "Trénink na simulacích, okamžitý rozbor vašich rozhodnutí, ladění taktiky a argumentace."
+  },
+  {
+   "nazev": "Taktická podpora",
+   "body": "Konzultace na telefonu v klíčových momentech jednání, společná příprava „shadow negotiation“, korekce taktiky v reálném čase."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ titulek or site.nazev }}</title>
+<meta name="description" content="{{ popis or site.popis }}">
+{% if site.navrh or noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<meta name="theme-color" content="{{ site.theme_color }}">
+<link rel="canonical" href="{{ site.url }}{{ cesta or '' }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="{{ titulek or site.nazev }}">
+<meta property="og:description" content="{{ popis or site.popis }}">
+<meta property="og:url" content="{{ site.url }}{{ cesta or '' }}">
+{% if og_url %}<meta property="og:image" content="{{ og_url }}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">{% endif %}
+<link rel="icon" href="{{ base }}img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
+<script>document.documentElement.classList.add('js')</script>
+{% block head %}{% endblock %}
+{% if jsonld %}<script type="application/ld+json">{{ jsonld|safe }}</script>{% endif %}
+</head>
+<body class="str-{{ stranka|default('uvod') }}">
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+<header class="hlavicka{% if prekryv|default(false) %} hlavicka--prekryv{% endif %}">
+  <div class="wrap hlavicka-in">
+    <a href="{{ url('') }}" class="logo" aria-label="Ondřej Vojáček – úvod">
+      <img src="{{ base }}img/logo.svg" alt="" width="48" height="40">
+      <span class="logo-text"><span class="logo-jmeno">Ondřej Vojáček</span><span class="logo-role">profesionální vyjednavač</span></span>
+    </a>
+    <button class="menu-tlac" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-car" aria-hidden="true"></span><span class="menu-txt">Menu</span></button>
+    <nav id="menu" class="menu" aria-label="Hlavní">
+      <ul role="list">
+      {% for n in site.nav if n.href != 'kontakt' %}<li><a href="{{ url(n.href) }}"{% if stranka|default('') == n.href %} aria-current="page"{% endif %}>{{ n.text }}</a></li>
+      {% endfor %}</ul>
+      <a class="tlac tlac--maly" href="{{ url('kontakt') }}"{% if stranka|default('') == 'kontakt' %} aria-current="page"{% endif %}>Popsat situaci</a>
+    </nav>
+  </div>
+</header>
+<main id="obsah">
+{% block obsah %}{% endblock %}
+</main>
+<footer class="paticka">
+  <div class="wrap paticka-in">
+    <div class="paticka-o">
+      <a href="{{ url('') }}" class="paticka-logo"><img src="{{ base }}img/logo.svg" alt="" width="58" height="48"><span>Ondřej Vojáček</span></a>
+      <p>Vyjednavač, konzultant a&nbsp;lektor vyjednávání. Pomáhám firmám i&nbsp;jednotlivcům dosáhnout lepších podmínek.</p>
+      <p class="paticka-kontakt"><a href="tel:+420731407976">+420 731 407 976</a><br><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></p>
+    </div>
+    <nav class="paticka-stul" aria-label="Rozcestník">
+      <p class="paticka-stul-nadpis">Kam si sednout</p>
+      <div class="ministul">
+        {% set mista = [('vyjednavani','Vyjednávání','m-h1'),('treninky','Tréninky','m-h2'),('reference','Reference','m-l'),('o-mne','O mně','m-p'),('kontakt','Kontakt','m-d')] %}
+        {% for href, text, kde in mista %}<a class="misto {{ kde }}" href="{{ url(href) }}"{% if stranka|default('') == href %} aria-current="page"{% endif %}>{{ text }}</a>{% endfor %}
+        <span class="ministul-deska" aria-hidden="true"></span>
+      </div>
+    </nav>
+    <div class="paticka-pravni">
+      <p>doc. Ing. Ondřej Vojáček, Ph.D. · IČ {{ site.ico }}<br>Krumlovská 527/4, 140 00 Praha 4 – Michle</p>
+      <p class="paticka-odkazy"><a href="https://ondrejvojacek.cz/obchodni-podminky">Obchodní podmínky</a> <a href="https://ondrejvojacek.cz/gdpr">Ochrana osobních údajů</a> <a href="https://ondrejvojacek.cz/cookies">Cookies</a></p>
+      <p class="paticka-mala">© 2026 Ondřej Vojáček</p>
+    </div>
+  </div>
+</footer>
+<script src="{{ asset('js/main.js') }}" defer></script>
+</body>
+</html>

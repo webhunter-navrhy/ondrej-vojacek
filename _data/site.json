@@ -1,0 +1,32 @@
+{
+  "slug": "ondrej-vojacek",
+  "nazev": "Ondřej Vojáček",
+  "titul": "doc. Ing. Ondřej Vojáček, Ph.D.",
+  "url": "https://webhunter-navrhy.github.io/ondrej-vojacek/",
+  "base": "/ondrej-vojacek/",
+  "lang": "cs",
+  "popis": "Profesionální vyjednavač doc. Ing. Ondřej Vojáček, Ph.D. Zastupuje firmy i jednotlivce v obchodních, cenových a krizových jednáních, připravuje je a trénuje týmy. Praha.",
+  "navrh": true,
+  "domena": "",
+  "og_image": "hero.jpg",
+  "logo": "img/logo.svg",
+  "theme_color": "#F4EFE6",
+  "typ": "ProfessionalService",
+  "ico": "03253384",
+  "kontakt": {
+    "email": "ondrej.vojacek@gmail.com",
+    "telefon": "+420 731 407 976",
+    "adresa": {"ulice": "Krumlovská 527/4", "psc": "140 00", "mesto": "Praha 4 – Michle", "zeme": "CZ"}
+  },
+  "oteviraci_doba": [],
+  "sameas": ["https://ondrejvojacek.cz/"],
+  "cenove_rozpeti": "",
+  "formular": {"endpoint": "", "demo": true, "predmet": "Nová situace z webu ondrejvojacek.cz"},
+  "nav": [
+    {"text": "Vyjednávání", "href": "vyjednavani"},
+    {"text": "Tréninky", "href": "treninky"},
+    {"text": "Reference", "href": "reference"},
+    {"text": "O mně", "href": "o-mne"},
+    {"text": "Kontakt", "href": "kontakt"}
+  ]
+}

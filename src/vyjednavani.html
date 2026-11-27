@@ -1,0 +1,72 @@
+{% extends "_base.html" %}
+{% from "_stul.html" import stul %}
+{% set titulek = 'Vyjednávání za vás, po vašem boku i příprava – Ondřej Vojáček' %}
+{% set popis = 'Zastupuji klienty v obchodních, cenových a strategických jednáních a při řešení sporů. Vyjednávám za vás, po vašem boku, nebo vás připravím.' %}
+{% set cesta = 'vyjednavani/' %}
+{% set stranka = 'vyjednavani' %}
+{% set o = data.obsah %}
+{% set ph_nadtitul = 'Vyjednávání' %}
+{% set ph_h1 = 'Řešíte něco, na čem vám hodně záleží?' %}
+{% set ph_perex = 'Když vám jde o&nbsp;hodně, nebojte se zavolat. Zastupuji klienty v&nbsp;obchodních, cenových a&nbsp;strategických jednáních. Připravuji strategii a&nbsp;vedu jednání tak, aby výsledek odpovídal skutečné síle vaší pozice.' %}
+{% set ph_foto = 'vyjednavani.jpg' %}
+{% set ph_alt = 'Ondřej Vojáček vysvětluje gestem postup jednání' %}
+{% set ph_pozice = '50% 35%' %}
+{% block obsah %}
+{% include "_podhero.html" %}
+
+<section class="sekce" aria-labelledby="h-formy">
+  <div class="wrap">
+    <div class="hlava-sekce hlava-sekce--radek">
+      <h2 id="h-formy" class="h-velky">Tři nejčastější formy spolupráce</h2>
+      <p class="perex">Rozdíl je v&nbsp;tom, kdo sedí u&nbsp;stolu. Plánek u&nbsp;každé formy ukazuje, kde jste vy a&nbsp;kde já.</p>
+    </div>
+    <div class="formy">
+      {% for f, kotva, delsi in [(o.formy[0], 'za-vas', 'Převezmu plnou zodpovědnost za proces a vyjednávám přímo za vás. Ideální volba, když potřebujete odclonit emoce, vytvořit taktický odstup od protistrany nebo naplno využít sílu profesionálního vyjednavače.'), (o.formy[2], 'pripravim-vas', 'Společně zanalyzujeme situaci, vytvoříme robustní strategii (vč. BATNA) a natrénujeme argumentaci. K jednacímu stolu jste připraveni využít nově nabyté know-how a znáte taktiku, se kterou převezmete kontrolu.'), (o.formy[1], 'po-boku', 'Sedím u jednacího stolu s vámi jako taktický poradce a partner. Kombinujeme vaši perfektní znalost produktu nebo oboru s profesionální vyjednávací strategií a v klíčových momentech mohu převzít iniciativu.')] %}
+      <article class="forma" id="{{ kotva }}">
+        <div class="forma-plan">{{ stul(f.id, 'Plánek: ' ~ f.stul, maly=true) }}</div>
+        <div class="forma-text">
+          <h3 class="h-stredni">{{ f.nazev }}</h3>
+          <p>{{ delsi }}</p>
+          <p class="forma-stul"><strong>U&nbsp;stolu:</strong> {{ f.stul }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--papir2" aria-labelledby="h-oblasti">
+  <div class="wrap">
+    <h2 id="h-oblasti" class="h-velky">Často řeším tyto 3&nbsp;oblasti</h2>
+    <div class="oblasti">
+      {% for ob in o.oblasti %}
+      <article class="oblast">
+        <h3 class="h-stredni">{{ ob.nazev }}</h3>
+        <p>{{ ob.text }}</p>
+        <div class="oblast-sl">
+          <h4>Typické situace</h4>
+          <ul role="list" class="seznam-cary">{% for p in ob.pripady %}<li>{{ p }}</li>{% endfor %}</ul>
+        </div>
+        <p class="oblast-pro"><span>S&nbsp;kým pracuji:</span> {{ ob.klienti }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce" aria-labelledby="h-prinos">
+  <div class="wrap prinos">
+    <h2 id="h-prinos" class="h-velky">Co přináší profesionální vyjednávání</h2>
+    <dl class="prinos-seznam">
+      <div><dt>Lepší podmínky</dt><dd>Příprava a&nbsp;struktura vedou k&nbsp;měřitelně lepším dohodám v&nbsp;cenách, termínech i&nbsp;smluvních podmínkách.</dd></div>
+      <div><dt>Kontrola nad jednáním</dt><dd>Pracuji se scénáři a&nbsp;alternativami. Každý krok je promyšlený, ne reaktivní.</dd></div>
+      <div><dt>Oddělení emocí od procesu</dt><dd>Profesionální vyjednavač jedná racionálně i&nbsp;pod tlakem. Vy zůstáváte v&nbsp;roli partnera.</dd></div>
+      <div><dt>Úspora času</dt><dd>Vyjednavač řeší jednání, vy se věnujete svému byznysu.</dd></div>
+    </dl>
+  </div>
+</section>
+
+{% set cta_nadpis = 'Řešíte důležité jednání?' %}
+{% set cta_text = 'Popište situaci. Navrhnu, zda je vhodnější zastoupení, příprava, nebo kombinace obojího.' %}
+{% include "_cta.html" %}
+{% endblock %}

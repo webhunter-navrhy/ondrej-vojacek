@@ -1,0 +1,20 @@
+{# Plánek jednacího stolu shora. stav: za | bok | priprava | trenink #}
+{% macro stul(stav='za', popis='', maly=false) %}
+<svg class="stul{% if maly %} stul--maly{% endif %}" data-stav="{{ stav }}" viewBox="0 0 680 440" role="img" aria-label="{{ popis }}" focusable="false">
+  <path class="mistnost" d="M516 296V16H16v408h500v-68"/>
+  <path class="dvere" d="M516 296a60 60 0 0 1 60 60"/>
+  <text class="pop pop-mistnost" x="30" y="44">jednací místnost</text>
+  <rect class="deska" x="106" y="152" width="320" height="136" rx="14"/>
+  <text class="pop pop-p" x="266" y="64" text-anchor="middle">Protistrana</text>
+  <text class="pop pop-k" x="266" y="64" text-anchor="middle">Kolegové v roli protistrany</text>
+  <line class="spoj spoj-za" x1="584" y1="332" x2="298" y2="332"/>
+  <line class="spoj spoj-pr" x1="584" y1="332" x2="298" y2="332"/>
+  <text class="pop pop-za" x="606" y="412" text-anchor="middle"><tspan x="606">průběžně</tspan><tspan x="606" dy="20">vás informuji</tspan></text>
+  <text class="pop pop-pr" x="606" y="412" text-anchor="middle"><tspan x="606">tichá</tspan><tspan x="606" dy="20">podpora</tspan></text>
+  <g class="f f-p f-p1"><g class="tvar"><ellipse rx="29" ry="13"/><circle r="13" cy="11"/></g></g>
+  <g class="f f-p f-p2"><g class="tvar"><ellipse rx="29" ry="13"/><circle r="13" cy="11"/></g></g>
+  <g class="f f-t"><g class="tvar"><ellipse rx="29" ry="13"/><circle r="13" cy="-11"/></g><text y="44" text-anchor="middle">kolega</text></g>
+  <g class="f f-vy"><g class="tvar"><ellipse rx="29" ry="13"/><circle r="13" cy="-11"/></g><text y="44" text-anchor="middle">Vy</text></g>
+  <g class="f f-ov"><g class="tvar"><ellipse rx="29" ry="13"/><circle r="13" cy="-11"/></g><text y="44" text-anchor="middle">Vojáček</text></g>
+</svg>
+{% endmacro %}

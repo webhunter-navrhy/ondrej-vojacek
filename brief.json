@@ -1,0 +1,64 @@
+{
+  "slug": "ondrej-vojacek",
+  "zdroj_url": "https://ondrejvojacek.cz/",
+  "firma": "doc. Ing. Ondřej Vojáček, Ph.D.",
+  "obor": ["profesionální vyjednávání (zastupování, příprava, asistence u stolu)", "tréninky vyjednávání pro firmy a jednotlivce", "řešení sporů a krizové vyjednávání"],
+  "ico": "03253384",
+  "ares": "IČ uvedené v patičce ondrejvojacek.cz",
+  "mesto": "Praha 4 – Michle",
+  "kontakty": {
+    "osoba": "doc. Ing. Ondřej Vojáček, Ph.D.",
+    "telefon": "+420 731 407 976",
+    "email": "ondrej.vojacek@gmail.com",
+    "adresa": "Krumlovská 527/4, Praha 4 – Michle, 140 00",
+    "zdroj": "https://ondrejvojacek.cz/kontakt (patička všech stránek)"
+  },
+  "logo": {
+    "soubory": ["static/img/logo.svg (vektorizace PNG potrace, 2 barvy)", "static/img/logo-svetle.svg (pro tmavý podklad)", "_research/assets/logo-D_nVa_pz.png originál 1257×1040"],
+    "poznamka": "značka VO: V navy + světle modrá, O navy kruh; nepřekreslováno, jen převedeno do vektoru",
+    "zdroj": "https://ondrejvojacek.cz/ (favicon/logo v hlavičce)"
+  },
+  "barvy": {"navy": "#1D3771", "modra": "#025CA8", "zdroj": "pixely loga (nejčastější barvy)"},
+  "pismo_puvodni": "Sora + DM Sans (současný web od MUSEA) – nový návrh záměrně jiné",
+  "fotky": [
+    {"soubor": "hero-portrait.jpg", "rozliseni": "1920×1277", "popis": "zkřížené ruce, skleněná stěna", "zdroj": "https://ondrejvojacek.cz/ (hero)"},
+    {"soubor": "vyjednavani-hero.jpg", "rozliseni": "1920×1278", "popis": "gesto u skla", "zdroj": "https://ondrejvojacek.cz/vyjednavani"},
+    {"soubor": "o-mne-hero.jpg", "rozliseni": "1920×1277", "popis": "telefonuje, úsměv", "zdroj": "https://ondrejvojacek.cz/o-mne"},
+    {"soubor": "about-portrait.jpg", "rozliseni": "1200×1422", "popis": "portrét s úsměvem", "zdroj": "https://ondrejvojacek.cz/"},
+    {"soubor": "treninky.jpg", "rozliseni": "1200×800", "popis": "trénink v podkrovní místnosti", "zdroj": "https://ondrejvojacek.cz/kurzy"},
+    {"soubor": "reference.jpg", "rozliseni": "1200×800", "popis": "výklad u tréninkového stolu", "zdroj": "https://ondrejvojacek.cz/reference"},
+    {"soubor": "media-*.jpg", "rozliseni": "800×450 (malé)", "popis": "náhledy Snídaně s Novou, Nastartujme Česko, podcast", "zdroj": "https://ondrejvojacek.cz/ (V médiích)"},
+    {"soubor": "loga klientů (16 PNG)", "zdroj": "https://ondrejvojacek.cz/ (Vybrané firmy a instituce)"}
+  ],
+  "fakta": [
+    {"fakt": "Profesionální vyjednavač, vysokoškolský pedagog a ekonom; zastupuje firmy i jednotlivce v důležitých jednáních", "zdroj": "https://ondrejvojacek.cz/"},
+    {"fakt": "17 let praxe, od roku 2009; výsledky v řádech stovek milionů korun; desítky vyřešených sporů", "zdroj": "https://ondrejvojacek.cz/"},
+    {"fakt": "Metody Harvardu, FBI a Yale + psychologie ovlivňování", "zdroj": "https://ondrejvojacek.cz/"},
+    {"fakt": "4 formy: vyjednávám za vás / připravím vás / po vašem boku / tréninky", "zdroj": "https://ondrejvojacek.cz/ a /vyjednavani"},
+    {"fakt": "3 oblasti: obchodní vyjednávání a kontrakty; cena a ochrana marže; spory a krizové vyjednávání (případy a typy klientů)", "zdroj": "https://ondrejvojacek.cz/vyjednavani"},
+    {"fakt": "Výsledky: prodej podniku +120 % oproti 1. nabídce; nákup nemovitosti −40,5 mil. Kč; regulace v energetice 14 mld. Kč; 10 mld. Kč dotací udrženo v ČR; pronájmy −19,5 % (10leté); +15 mil. Kč p.a.; nákup technologie −1,1 mil. Kč", "zdroj": "https://ondrejvojacek.cz/ a /reference"},
+    {"fakt": "Co jsem vyjednával: 12 položek (kontrakt 150 mil. Kč p.a., 230 mil. Kč p.a., podíl 32 mil. Kč, prodej firmy 24 mil. Kč, pozemek +35 %, hala sleva 46 % = 13,5 mil. Kč, …)", "zdroj": "https://ondrejvojacek.cz/reference"},
+    {"fakt": "Průběh: pochopení situace → strategie a příprava → vyjednávání → výsledek", "zdroj": "https://ondrejvojacek.cz/"},
+    {"fakt": "Veřejný trénink Strategie a psychologie vyjednávání: 3 dny, 44 000 Kč, max. 10 účastníků; termíny 13. 1. + 21. 1. + 25. 2. 2027 (volná 2 místa) a 16. 3. + 23. 3. + 27. 4. 2027, Praha a okolí", "zdroj": "https://ondrejvojacek.cz/kurzy/verejny-trenink"},
+    {"fakt": "Firemní tréninky: Strategie a psychologie (2–3 dny, od 146 000 Kč), Cenová jednání a obrana proti tlaku (2–3 dny, od 137 000 Kč), Strategické a krizové vyjednávání pro management (1–2 dny, od 144 000 Kč); skupiny 5–10 osob", "zdroj": "https://ondrejvojacek.cz/kurzy/*"},
+    {"fakt": "Individuální trénink: zpravidla 3 odpolední bloky, cena na dotaz", "zdroj": "https://ondrejvojacek.cz/kurzy/individualni-trenink"},
+    {"fakt": "Tréninky: 70 % praxe a simulací, 100 % použitelnost, 15+ let zkušeností; FAQ 5 otázek", "zdroj": "https://ondrejvojacek.cz/kurzy (+ app JS)"},
+    {"fakt": "Média: TV Nova Snídaně s Novou (červen 2026), TN Live Nastartujme Česko (2026), YouTube podcast Tajemství profi vyjednavače (červen 2026)", "zdroj": "https://ondrejvojacek.cz/ (V médiích, odkazy na zdroje)"},
+    {"fakt": "Působil: Czech Coal, PwC ČR, CERGE-EI, IREAS, ČEZ, Teplárenské sdružení ČR, NCEU, VŠE v Praze, ČVUT Fakulta strojní; 3 odborné publikace (JCLEPRO IF 11,1; RSER IF 16,3; WEJ IF 1,8)", "zdroj": "https://ondrejvojacek.cz/o-mne"},
+    {"fakt": "10 referencí se jménem, rolí a firmou (Havelka, Heřman, Vacek, Kadlec, Nový, Častková, Křivanec, Klíma, Prokůpek, Hájek)", "zdroj": "https://ondrejvojacek.cz/ (reference)"},
+    {"fakt": "16 firem a institucí (ČVUT, Czech Coal, Teplárenské sdružení, Lesy ČR, MPO, CERGE-EI, KB, WOOD & Company, Lagardère, Digiteq, Fidurock, Schott, CPI PG, Alltube, Assetio, Tarpan)", "zdroj": "https://ondrejvojacek.cz/"},
+    {"fakt": "Ozve se do 24 hodin", "zdroj": "https://ondrejvojacek.cz/kontakt"}
+  ],
+  "cilova_skupina": "majitelé firem, CEO, CFO, obchodní ředitelé, management, právní oddělení, soukromé osoby v důležitém jednání; HR/L&D pro tréninky",
+  "ton": "věcný, sebevědomý, klidný; 1. osoba (já); žádné superlativy navíc",
+  "claimy": ["Vyjednávání, ve kterém jde o výsledek, nenechávejte náhodě.", "Když vám jde o hodně, nebojte se zavolat."],
+  "chybi": [
+    "souhlas s uvedením jmen a firem v referencích na novém webu (na současném webu veřejně jsou)",
+    "náhledy médií ve vyšším rozlišení (máme 800×450)",
+    "další fotky z jednání/tréninků (máme 6 portrétů a 2 z tréninku)",
+    "podrobnosti k titulu doc. (instituce, obor) – web uvádí jen VŠE a ČVUT jako působiště",
+    "skutečný endpoint formuláře (návrh je v demo režimu)",
+    "texty GDPR / obchodních podmínek / cookies – v návrhu jen odkaz na stávající znění"
+  ],
+  "_poznamka": "Druhý web klienta umenidohody.cz staví paralelně jiný fork – jiný koncept, písmo i skladba."
+}

@@ -1,0 +1,79 @@
+{% extends "_base.html" %}
+{% set titulek = 'O mně – doc. Ing. Ondřej Vojáček, Ph.D.' %}
+{% set popis = 'Profesionální vyjednavač, vysokoškolský pedagog a ekonom. Zastupuji klienty v obchodních jednáních a sporech a učím vyjednávání jako disciplínu.' %}
+{% set cesta = 'o-mne/' %}
+{% set stranka = 'o-mne' %}
+{% set o = data.obsah %}
+{% set ph_nadtitul = 'O mně' %}
+{% set ph_h1 = 'doc. Ing. Ondřej Vojáček, Ph.D.' %}
+{% set ph_perex = 'Profesionální vyjednavač, vysokoškolský pedagog a ekonom.' %}
+{% set ph_tlacitka = false %}
+{% set ph_foto = 'o-mne.jpg' %}
+{% set ph_alt = 'Ondřej Vojáček' %}
+{% set ph_pozice = '50% 30%' %}
+{% block obsah %}
+{% include "_podhero.html" %}
+
+<section class="sekce" aria-labelledby="h-pribeh">
+  <div class="wrap pribeh">
+    <h2 id="h-pribeh" class="visually-hidden">Jak pracuji</h2>
+    <p class="pribeh-uvod">Vyjednávání je pro mne promyšlenou partií, při které emoce a ego nahrazuji strukturou, rozvahou a nadhledem.</p>
+    <div class="pribeh-text">
+      <p>Úspěšně jsem zastupoval své klienty v řadě důležitých obchodních vyjednávání a konfliktů. Klíčem k úspěchu byla vždy důsledná příprava, trpělivost a kontrola emocí.</p>
+      <p>Své know-how předávám dál skrze tréninky vyjednávání. Učím jen to, co sám denně používám a co přináší výsledky.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--papir2" aria-labelledby="h-pristup">
+  <div class="wrap">
+    <h2 id="h-pristup" class="h-velky">Čím je můj přístup výjimečný</h2>
+    <dl class="misto-ceho">
+      <div><dt>Zkušenosti a know-how <span>místo improvizace</span></dt><dd>Když zastupuji klienta, jdu ke stolu s detailní přípravou, scénáři a jasným cílem.</dd></div>
+      <div><dt>Odstup a nadhled <span>místo emocí</span></dt><dd>Dosáhnu úspěchu s chladnou hlavou, přípravou a jasnou strategií.</dd></div>
+      <div><dt>Trénink dovedností <span>místo teorie</span></dt><dd>Učím vyjednávání jako disciplínu, s jasnou strukturou a měřitelnými výsledky.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sekce" aria-labelledby="h-pusobil">
+  <div class="wrap dve-sl">
+    <div>
+      <h2 id="h-pusobil" class="h-stredni">Kde jsem působil</h2>
+      <ul class="pusobil" role="list">{% for p in o.pusobil %}<li>{{ p }}</li>{% endfor %}</ul>
+    </div>
+    <div>
+      <h2 class="h-stredni">Akademické publikace v&nbsp;top světových žurnálech</h2>
+      <ul class="publikace" role="list">
+        {% for p in o.publikace %}
+        <li><a href="{{ p.url }}" rel="noopener" target="_blank"><span class="pub-zurnal">{{ p.zurnal }}</span><span class="pub-if">IF {{ p['if'] }}</span><span class="pub-otevrit">Otevřít článek</span></a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--papir2 sekce--media" aria-labelledby="h-media">
+  <div class="wrap">
+    <h2 id="h-media" class="h-velky">V&nbsp;médiích</h2>
+    {% include "_media.html" %}
+  </div>
+</section>
+
+<section class="sekce" aria-labelledby="h-pro-vas">
+  <div class="wrap pro-vas">
+    <div class="pro-vas-foto">{{ img('portret.jpg', 'Portrét Ondřeje Vojáčka', sizes='(min-width: 900px) 40vw, 100vw') }}</div>
+    <div class="pro-vas-text">
+      <h2 id="h-pro-vas" class="h-velky">Co mohu udělat pro vás</h2>
+      <p class="perex">Zastupuji klienty při strategických obchodních a cenových jednáních a při řešení vyhrocených sporů. Zároveň vás na taková jednání dokážu připravit.</p>
+      <p>Své know-how předávám dál skrze firemní a veřejné tréninky vyjednávání. Učím jen to, co sám denně používám a co přináší měřitelné výsledky.</p>
+      <div class="tlacitka">
+        <a class="tlac" href="{{ url('kontakt') }}">Kontaktovat pro zastupování</a>
+        <a class="odkaz-sipka" href="{{ url('treninky') }}">Prohlédnout si tréninky</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include "_cta.html" %}
+{% endblock %}

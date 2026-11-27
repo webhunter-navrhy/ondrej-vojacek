@@ -1,0 +1,29 @@
+{% extends "_base.html" %}
+{% from "_stul.html" import stul %}
+{% set titulek = 'Kontakt – Ondřej Vojáček, profesionální vyjednavač' %}
+{% set popis = 'Popište mi situaci nebo mi zavolejte na +420 731 407 976. Ať hledáte zastoupení, přípravu na jednání nebo trénink, začneme krátkým rozhovorem.' %}
+{% set cesta = 'kontakt/' %}
+{% set stranka = 'kontakt' %}
+{% set bez_cta = true %}
+{% block obsah %}
+<section class="kontakt" aria-labelledby="h1">
+  <div class="wrap kontakt-in">
+    <div class="kontakt-text">
+      <p class="nadtitul nadtitul--tmavy">Kontakt</p>
+      <h1 id="h1" class="kontakt-h">Popište mi situaci nebo mi zavolejte. Navrhnu další krok</h1>
+      <p class="perex">Ať hledáte zastoupení, přípravu na jednání nebo trénink, začneme krátkým rozhovorem. Společně určíme, jaký formát spolupráce dává smysl.</p>
+      <dl class="kontakt-udaje">
+        <div><dt>Telefon</dt><dd><a href="tel:+420731407976">+420 731 407 976</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></dd></div>
+        <div><dt>Adresa</dt><dd>Krumlovská 527/4, 140 00 Praha 4 – Michle</dd></div>
+        <div><dt>IČ</dt><dd>03253384</dd></div>
+      </dl>
+    </div>
+    <div class="kontakt-form">
+      <h2 class="h-maly">Kdo má sedět u stolu?</h2>
+      <p class="kontakt-pozn">Nemusíte vědět. Vyberte, co je vám nejblíž, nebo nechte na mně.</p>
+      {% include "_formular.html" %}
+    </div>
+  </div>
+</section>
+{% endblock %}

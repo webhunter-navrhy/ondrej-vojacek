@@ -1,0 +1,17 @@
+{# Pruhy první nabídka → dohoda. Stupnice 0 až 2,3× první nabídky. #}
+<ul class="kotvy" role="list">
+  {% for k in data.obsah.kotvy %}
+  {% set a = (100 / 2.3) | round(2) %}{% set b = (k.pomer * 100 / 2.3) | round(2) %}
+  <li class="kotva{% if k.pomer < 1 %} kotva--dolu{% endif %}">
+    <div class="kotva-hlava">
+      <span class="kotva-cislo">{{ k.zmena }}</span>
+      <span class="kotva-co">{{ k.co }}<span class="kotva-pozn">{{ k.pozn }}</span></span>
+    </div>
+    <div class="kotva-pruh{% if b > 88 %} kotva-pruh--konec{% endif %}" style="--a: {{ a }}%; --b: {{ b }}%" aria-hidden="true">
+      <span class="kotva-vypln"></span>
+      <span class="kotva-bod kotva-bod--nabidka"><span>první nabídka</span></span>
+      <span class="kotva-bod kotva-bod--dohoda"><span>dohoda</span></span>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

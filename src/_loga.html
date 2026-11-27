@@ -1,0 +1,3 @@
+<ul class="loga" role="list">
+  {% for l in data.loga %}<li><img src="{{ base }}{{ l.soubor }}" alt="{{ l.alt }}" width="{{ l.w }}" height="{{ l.h }}" loading="lazy" decoding="async"></li>{% endfor %}
+</ul>

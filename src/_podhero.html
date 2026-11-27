@@ -1,0 +1,15 @@
+{# Úvod podstránky: nadtitul, H1, perex, tlačítka; pak fotka přes celou šířku. Proměnné: ph_* #}
+<section class="podhero" aria-labelledby="h1">
+  <div class="wrap podhero-in">
+    <p class="nadtitul nadtitul--tmavy">{{ ph_nadtitul }}</p>
+    <h1 id="h1" class="podhero-h">{{ ph_h1|safe }}</h1>
+    <div class="podhero-dole">
+      <p class="perex perex--velky">{{ ph_perex|safe }}</p>
+      {% if ph_tlacitka|default(true) %}<div class="tlacitka">
+        <a class="tlac" href="{{ url('kontakt') }}">Popsat situaci</a>
+        <a class="odkaz-sipka" href="tel:+420731407976">+420 731 407 976</a>
+      </div>{% endif %}
+    </div>
+  </div>
+</section>
+<div class="pas-foto">{{ img(ph_foto, ph_alt, sizes='100vw', styl='object-position:' ~ ph_pozice|default('50% 40%')) }}</div>

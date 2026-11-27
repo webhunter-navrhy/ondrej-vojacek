@@ -1,0 +1,136 @@
+{% extends "_base.html" %}
+{% from "_stul.html" import stul %}
+{% set titulek = 'Ondřej Vojáček – profesionální vyjednavač a trenér vyjednávání' %}
+{% set cesta = '' %}
+{% set stranka = 'uvod' %}
+{% set o = data.obsah %}
+{% block obsah %}
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-foto">
+    {{ img('hero.jpg', 'Ondřej Vojáček, profesionální vyjednavač, se zkříženýma rukama', sizes='100vw', cls='hero-img') }}
+  </div>
+  <div class="hero-text">
+    <p class="nadtitul">doc. Ing. Ondřej Vojáček, Ph.D. · profesionální vyjednavač</p>
+    <h1 id="h1">Vyjednávání, ve kterém jde o&nbsp;výsledek, nenechávejte náhodě.</h1>
+    <p class="hero-lead">Zastupuji firmy i&nbsp;jednotlivce v&nbsp;důležitých jednáních. Připravuji strategii a&nbsp;učím vyjednávat tak, aby se lepší výsledek nestal výjimkou, ale standardem.</p>
+    <div class="tlacitka">
+      <a class="tlac tlac--svetly" href="{{ url('kontakt') }}">Popsat situaci</a>
+      <a class="odkaz-sipka odkaz-sipka--svetly" href="{{ url('treninky') }}">Prohlédnout tréninky</a>
+    </div>
+  </div>
+</section>
+
+<section class="sekce duvody" aria-label="Proč profesionální vyjednavač">
+  <div class="wrap duvody-in">
+    <div class="duvod">
+      <h2 class="duvod-h">Kontrola nad situací</h2>
+      <p>Oddělím emoce od procesu. Dosáhnu úspěchu s&nbsp;chladnou hlavou, přípravou a&nbsp;jasnou strategií.</p>
+    </div>
+    <div class="duvod">
+      <h2 class="duvod-h">17&nbsp;let praxe, od roku 2009</h2>
+      <p>Reálná vyjednávání s&nbsp;výsledky v&nbsp;řádech stovek milionů korun. Desítky vyřešených sporů.</p>
+    </div>
+    <div class="duvod">
+      <h2 class="duvod-h">Metody Harvardu, FBI a&nbsp;Yale</h2>
+      <p>Strategie ověřené v&nbsp;nejnáročnějším prostředí, propojené s&nbsp;psychologií ovlivňování.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--stul" id="kdo-sedi-u-stolu" aria-labelledby="h-stul">
+  <div class="wrap">
+    <div class="hlava-sekce hlava-sekce--radek">
+      <h2 id="h-stul" class="h-velky">Kdo bude sedět u&nbsp;stolu?</h2>
+      <p class="perex">Spolupracovat můžeme čtyřmi způsoby. Liší se tím, kdo s&nbsp;protistranou mluví. Vyberte si a&nbsp;podívejte se, jak to u&nbsp;jednání vypadá.</p>
+    </div>
+    <div class="plan" data-plan>
+      <div class="plan-obraz">
+        {{ stul('za', 'Plánek jednání: Vojáček sedí u stolu naproti protistraně, vy jste mimo místnost a on vás průběžně informuje.') }}
+      </div>
+      <div class="plan-ovladani">
+        <div class="plan-tabs" role="tablist" aria-label="Forma spolupráce">
+          {% for f in o.formy %}<button type="button" role="tab" id="tab-{{ f.id }}" aria-controls="panel-{{ f.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}" {% if not loop.first %}tabindex="-1"{% endif %} data-stav="{{ f.id }}">{{ f.tab }}</button>{% endfor %}
+        </div>
+        {% for f in o.formy %}
+        <div class="plan-panel" role="tabpanel" id="panel-{{ f.id }}" aria-labelledby="tab-{{ f.id }}" data-popis="{{ f.stul }}" {% if not loop.first %}hidden{% endif %}>
+          <h3>{{ f.nazev }}</h3>
+          <p class="plan-text">{{ f.text }}</p>
+          <dl class="plan-fakta">
+            <div><dt>U&nbsp;stolu</dt><dd>{{ f.stul }}</dd></div>
+            <div><dt>Dává smysl</dt><dd>{{ f.kdy }}</dd></div>
+          </dl>
+          <a class="odkaz-sipka" href="{{ url(f.odkaz) }}{{ f.kotva }}">{{ f.odkaz_text }}</a>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--vysledky" aria-labelledby="h-vysl">
+  <div class="wrap">
+    <div class="hlava-sekce hlava-sekce--radek">
+      <h2 id="h-vysl" class="h-velky">Kolik to klientům přineslo</h2>
+      <p class="perex">Každý pruh ukazuje, kam se dohoda posunula od první nabídky protistrany. Konkrétní detaily sdílím osobně, podle kontextu zakázky.</p>
+    </div>
+    {% include "_kotvy.html" %}
+    <ul class="cisla" role="list">
+      {% for c in o.cisla[:3] %}<li><span class="cislo">{{ c.hodnota }}</span><span class="cislo-co">{{ c.co }}</span><span class="cislo-pozn">{{ c.pozn }}</span></li>{% endfor %}
+    </ul>
+    <p class="vpravo"><a class="odkaz-sipka" href="{{ url('reference') }}">Všechny výsledky a&nbsp;reference</a></p>
+  </div>
+</section>
+
+<section class="sekce sekce--prubeh" aria-labelledby="h-prubeh">
+  <div class="wrap prubeh">
+    <div class="prubeh-hlava">
+      <h2 id="h-prubeh" class="h-velky">Jak spolupráce probíhá</h2>
+      <p class="perex">Od prvního rozhovoru po podpis. U&nbsp;každého kroku víte, co se děje a&nbsp;proč.</p>
+    </div>
+    <ol class="kroky">
+      <li><h3>Pochopení situace</h3><p>Zmapuji cíle, prostor pro dohodu a&nbsp;klíčové proměnné.</p></li>
+      <li><h3>Strategie a&nbsp;příprava</h3><p>Připravím scénáře, argumentaci a&nbsp;doporučení pro klíčové momenty.</p></li>
+      <li><h3>Vyjednávání</h3><p>Vstoupím do jednání po vašem boku, nebo vás v&nbsp;něm přímo zastoupím.</p></li>
+      <li><h3>Výsledek</h3><p>Dosáhneme vašeho cíle. Bez chyb a&nbsp;zbytečných ústupků.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="citat-blok" aria-label="Proč klienti svěřují jednání do mých rukou">
+  <div class="citat-foto">{{ img('portret.jpg', 'Ondřej Vojáček s úsměvem', sizes='(min-width: 64rem) 42vw, 100vw') }}</div>
+  <div class="citat-text">
+    <blockquote class="citat-velky"><p>„Většina lidí nepřichází o&nbsp;peníze kvůli slabé pozici, ale proto, že podcenili přípravu a&nbsp;neznají hru, kterou protistrana hraje.“</p></blockquote>
+    <h2 class="h-stredni">Proč klienti svěřují klíčová jednání do mých rukou</h2>
+    <p>Spojuji 17&nbsp;let tvrdé praxe s&nbsp;metodami Harvardu a&nbsp;FBI. Jako profesionální vyjednavač zastupuji klienty od složitých obchodních kontraktů po řešení krizových sporů, kde rozhoduje know-how, strategie a&nbsp;chladná hlava. Pokud nevyjednávám přímo za vás, připravím vás nebo váš tým tak, abyste už nikdy nenechali peníze na stole zbytečně.</p>
+    <a class="odkaz-sipka" href="{{ url('o-mne') }}">Kdo jsem a&nbsp;kde jsem působil</a>
+  </div>
+</section>
+
+<section class="sekce sekce--media" aria-labelledby="h-media">
+  <div class="wrap">
+    <div class="hlava-sekce hlava-sekce--radek">
+      <h2 id="h-media" class="h-velky">V&nbsp;médiích</h2>
+      <p class="perex">O&nbsp;vyjednávání mluvím v&nbsp;televizi i&nbsp;v&nbsp;podcastech. Nejčastěji o&nbsp;tom, jak si říct o&nbsp;lepší cenu.</p>
+    </div>
+    {% include "_media.html" %}
+  </div>
+</section>
+
+<section class="sekce sekce--reference" aria-labelledby="h-ref">
+  <div class="wrap">
+    <h2 id="h-ref" class="h-velky">Co říkají klienti</h2>
+    <div class="ref-trojice">
+      {% for c in [o.citace[0], o.citace[3], o.citace[2]] %}
+      <figure class="ref{% if loop.first %} ref--velka{% endif %}">
+        <blockquote><p>„{{ c.text }}“</p></blockquote>
+        <figcaption><strong>{{ c.jmeno }}</strong><span>{{ c.role }}</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="loga-nadpis">Vyjednával jsem pro firmy a&nbsp;instituce, mezi nimi</p>
+    {% include "_loga.html" %}
+  </div>
+</section>
+
+{% include "_cta.html" %}
+{% endblock %}

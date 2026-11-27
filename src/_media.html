@@ -1,0 +1,10 @@
+    <div class="media">
+      {% for m in data.obsah.media %}
+      <a class="medium{% if loop.first %} medium--velke{% endif %}" href="{{ m.url }}" target="_blank" rel="noopener">
+        <span class="medium-foto">{{ img(m.img, m.alt, sizes='(min-width: 64rem) 40vw, 100vw') }}<span class="medium-hraj" aria-hidden="true"></span></span>
+        <span class="medium-kde">{{ m.kde }} · {{ m.kdy }}</span>
+        <span class="medium-nazev">{{ m.porad }}</span>
+        <span class="medium-tema">{{ m.tema }}</span>
+      </a>
+      {% endfor %}
+    </div>
