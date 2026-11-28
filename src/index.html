@@ -1,136 +1,211 @@
 {% extends "_base.html" %}
-{% from "_stul.html" import stul %}
 {% set titulek = 'Ondřej Vojáček – profesionální vyjednavač a trenér vyjednávání' %}
 {% set cesta = '' %}
 {% set stranka = 'uvod' %}
 {% set o = data.obsah %}
 {% block obsah %}
+
 <section class="hero" aria-labelledby="h1">
   <div class="hero-foto">
-    {{ img('hero.jpg', 'Ondřej Vojáček, profesionální vyjednavač, se zkříženýma rukama', sizes='100vw', cls='hero-img') }}
+    {{ img('hero-barva.jpg', 'Ondřej Vojáček s úsměvem u mikrofonu při rozhovoru o vyjednávání', sizes='(min-width: 64rem) 58vw, 100vw', styl='object-position: 46% 30%') }}
+    <p class="hero-popisek">Podcast Tajemství profi vyjednavače, 2026</p>
   </div>
-  <div class="hero-text">
-    <p class="nadtitul">doc. Ing. Ondřej Vojáček, Ph.D. · profesionální vyjednavač</p>
-    <h1 id="h1">Vyjednávání, ve kterém jde o&nbsp;výsledek, nenechávejte náhodě.</h1>
-    <p class="hero-lead">Zastupuji firmy i&nbsp;jednotlivce v&nbsp;důležitých jednáních. Připravuji strategii a&nbsp;učím vyjednávat tak, aby se lepší výsledek nestal výjimkou, ale standardem.</p>
-    <div class="tlacitka">
-      <a class="tlac tlac--svetly" href="{{ url('kontakt') }}">Popsat situaci</a>
-      <a class="odkaz-sipka odkaz-sipka--svetly" href="{{ url('treninky') }}">Prohlédnout tréninky</a>
-    </div>
-  </div>
-</section>
-
-<section class="sekce duvody" aria-label="Proč profesionální vyjednavač">
-  <div class="wrap duvody-in">
-    <div class="duvod">
-      <h2 class="duvod-h">Kontrola nad situací</h2>
-      <p>Oddělím emoce od procesu. Dosáhnu úspěchu s&nbsp;chladnou hlavou, přípravou a&nbsp;jasnou strategií.</p>
-    </div>
-    <div class="duvod">
-      <h2 class="duvod-h">17&nbsp;let praxe, od roku 2009</h2>
-      <p>Reálná vyjednávání s&nbsp;výsledky v&nbsp;řádech stovek milionů korun. Desítky vyřešených sporů.</p>
-    </div>
-    <div class="duvod">
-      <h2 class="duvod-h">Metody Harvardu, FBI a&nbsp;Yale</h2>
-      <p>Strategie ověřené v&nbsp;nejnáročnějším prostředí, propojené s&nbsp;psychologií ovlivňování.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sekce sekce--stul" id="kdo-sedi-u-stolu" aria-labelledby="h-stul">
-  <div class="wrap">
-    <div class="hlava-sekce hlava-sekce--radek">
-      <h2 id="h-stul" class="h-velky">Kdo bude sedět u&nbsp;stolu?</h2>
-      <p class="perex">Spolupracovat můžeme čtyřmi způsoby. Liší se tím, kdo s&nbsp;protistranou mluví. Vyberte si a&nbsp;podívejte se, jak to u&nbsp;jednání vypadá.</p>
-    </div>
-    <div class="plan" data-plan>
-      <div class="plan-obraz">
-        {{ stul('za', 'Plánek jednání: Vojáček sedí u stolu naproti protistraně, vy jste mimo místnost a on vás průběžně informuje.') }}
-      </div>
-      <div class="plan-ovladani">
-        <div class="plan-tabs" role="tablist" aria-label="Forma spolupráce">
-          {% for f in o.formy %}<button type="button" role="tab" id="tab-{{ f.id }}" aria-controls="panel-{{ f.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}" {% if not loop.first %}tabindex="-1"{% endif %} data-stav="{{ f.id }}">{{ f.tab }}</button>{% endfor %}
-        </div>
-        {% for f in o.formy %}
-        <div class="plan-panel" role="tabpanel" id="panel-{{ f.id }}" aria-labelledby="tab-{{ f.id }}" data-popis="{{ f.stul }}" {% if not loop.first %}hidden{% endif %}>
-          <h3>{{ f.nazev }}</h3>
-          <p class="plan-text">{{ f.text }}</p>
-          <dl class="plan-fakta">
-            <div><dt>U&nbsp;stolu</dt><dd>{{ f.stul }}</dd></div>
-            <div><dt>Dává smysl</dt><dd>{{ f.kdy }}</dd></div>
-          </dl>
-          <a class="odkaz-sipka" href="{{ url(f.odkaz) }}{{ f.kotva }}">{{ f.odkaz_text }}</a>
-        </div>
-        {% endfor %}
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="nadtitul">Profesionální vyjednavač</p>
+      <h1 id="h1" class="hero-h">Vyjednávání, ve kterém jde o&nbsp;výsledek, nenechávejte náhodě.</h1>
+      <p class="hero-perex">Zastupuji firmy i&nbsp;jednotlivce v&nbsp;důležitých jednáních. Připravuji strategii a&nbsp;učím vyjednávat tak, aby se lepší výsledek nestal výjimkou, ale standardem.</p>
+      <div class="tlacitka">
+        <a class="tlac" href="{{ url('kontakt') }}">Popsat situaci</a>
+        <a class="odkaz-sipka" href="{{ url('vyjednavani') }}">Jak zastupuji klienty</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sekce sekce--vysledky" aria-labelledby="h-vysl">
+<section class="duvera" aria-label="Kvalifikace a praxe">
   <div class="wrap">
-    <div class="hlava-sekce hlava-sekce--radek">
-      <h2 id="h-vysl" class="h-velky">Kolik to klientům přineslo</h2>
-      <p class="perex">Každý pruh ukazuje, kam se dohoda posunula od první nabídky protistrany. Konkrétní detaily sdílím osobně, podle kontextu zakázky.</p>
-    </div>
-    {% include "_kotvy.html" %}
-    <ul class="cisla" role="list">
-      {% for c in o.cisla[:3] %}<li><span class="cislo">{{ c.hodnota }}</span><span class="cislo-co">{{ c.co }}</span><span class="cislo-pozn">{{ c.pozn }}</span></li>{% endfor %}
+    <ul class="duvera-pas" role="list">
+      <li><span class="duvera-h">Od roku 2009</span><span class="duvera-t">u&nbsp;jednacího stolu. Výsledky v&nbsp;řádech stovek milionů korun, desítky vyřešených sporů.</span></li>
+      <li><span class="duvera-h">doc. Ing., Ph.D.</span><span class="duvera-t">Docent a&nbsp;ekonom. Působil na VŠE v&nbsp;Praze a&nbsp;ČVUT.</span></li>
+      <li><span class="duvera-h">Harvard · FBI · Yale</span><span class="duvera-t">Metody ověřené v&nbsp;nejnáročnějším prostředí, propojené s&nbsp;psychologií ovlivňování.</span></li>
+      <li><span class="duvera-h">IF&nbsp;16,3</span><span class="duvera-t">Akademické publikace v&nbsp;top světových žurnálech.</span></li>
     </ul>
-    <p class="vpravo"><a class="odkaz-sipka" href="{{ url('reference') }}">Všechny výsledky a&nbsp;reference</a></p>
   </div>
 </section>
 
-<section class="sekce sekce--prubeh" aria-labelledby="h-prubeh">
-  <div class="wrap prubeh">
-    <div class="prubeh-hlava">
-      <h2 id="h-prubeh" class="h-velky">Jak spolupráce probíhá</h2>
-      <p class="perex">Od prvního rozhovoru po podpis. U&nbsp;každého kroku víte, co se děje a&nbsp;proč.</p>
+<section class="sekce oblasti-sekce" aria-labelledby="h-oblasti">
+  <div class="wrap">
+    <div class="hlava">
+      <p class="nadtitul">Co pro vás řeším</p>
+      <h2 id="h-oblasti" class="h2">Jednání, na kterých vám hodně záleží</h2>
+      <p class="perex">Zastupuji klienty v&nbsp;obchodních, cenových a&nbsp;strategických jednáních. Připravuji strategii a&nbsp;vedu jednání tak, aby výsledek odpovídal skutečné síle vaší pozice.</p>
     </div>
-    <ol class="kroky">
-      <li><h3>Pochopení situace</h3><p>Zmapuji cíle, prostor pro dohodu a&nbsp;klíčové proměnné.</p></li>
-      <li><h3>Strategie a&nbsp;příprava</h3><p>Připravím scénáře, argumentaci a&nbsp;doporučení pro klíčové momenty.</p></li>
-      <li><h3>Vyjednávání</h3><p>Vstoupím do jednání po vašem boku, nebo vás v&nbsp;něm přímo zastoupím.</p></li>
-      <li><h3>Výsledek</h3><p>Dosáhneme vašeho cíle. Bez chyb a&nbsp;zbytečných ústupků.</p></li>
+    <div class="oblasti">
+      {% for ob, foto, alt, poz in [
+        (o.oblasti[0], 'vyjednavani.jpg', 'Ondřej Vojáček vysvětluje gestem postup jednání', '62% 30%'),
+        (o.oblasti[1], 'o-mne.jpg', 'Ondřej Vojáček telefonuje s klientem', '68% 30%'),
+        (o.oblasti[2], 'rozhovor.jpg', 'Ondřej Vojáček soustředěně naslouchá', '50% 30%')] %}
+      <article class="oblast">
+        <div class="oblast-foto">{{ img(foto, alt, sizes='(min-width: 64rem) 30vw, 100vw', styl='object-position: ' ~ poz) }}</div>
+        <div class="oblast-telo">
+          <p class="oblast-c">0{{ loop.index }}</p>
+          <h3 class="oblast-h">{{ ob.nazev }}</h3>
+          <p class="oblast-text">{{ ob.text }}</p>
+          <ul class="oblast-pripady" role="list">{% for p in ob.pripady[:4] %}<li>{{ p }}</li>{% endfor %}</ul>
+          <p class="oblast-pro"><span>S&nbsp;kým pracuji</span>{{ ob.klienti }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--bila formy-sekce" aria-labelledby="h-formy">
+  <div class="wrap">
+    <div class="hlava hlava--radek">
+      <div>
+        <p class="nadtitul">Formy spolupráce</p>
+        <h2 id="h-formy" class="h2">Čtyři způsoby, jak můžeme spolupracovat</h2>
+      </div>
+      <p class="perex">Liší se tím, kdo s&nbsp;protistranou mluví. Pokud nevíte, co zvolit, popište mi situaci a&nbsp;navrhnu to sám.</p>
+    </div>
+    <ol class="formy" role="list">
+      {% for f in o.formy %}
+      <li class="forma">
+        <p class="forma-c">{{ ['I.','II.','III.','IV.'][loop.index0] }}</p>
+        <h3 class="forma-h">{{ f.nazev }}</h3>
+        <p>{{ f.text }}</p>
+        <p class="forma-kdy"><span>Dává smysl</span>{{ f.kdy }}</p>
+        <a class="odkaz-sipka" href="{{ url(f.odkaz) }}{{ f.kotva }}">{{ f.odkaz_text }}</a>
+      </li>
+      {% endfor %}
     </ol>
   </div>
 </section>
 
-<section class="citat-blok" aria-label="Proč klienti svěřují jednání do mých rukou">
-  <div class="citat-foto">{{ img('portret.jpg', 'Ondřej Vojáček s úsměvem', sizes='(min-width: 64rem) 42vw, 100vw') }}</div>
-  <div class="citat-text">
-    <blockquote class="citat-velky"><p>„Většina lidí nepřichází o&nbsp;peníze kvůli slabé pozici, ale proto, že podcenili přípravu a&nbsp;neznají hru, kterou protistrana hraje.“</p></blockquote>
-    <h2 class="h-stredni">Proč klienti svěřují klíčová jednání do mých rukou</h2>
-    <p>Spojuji 17&nbsp;let tvrdé praxe s&nbsp;metodami Harvardu a&nbsp;FBI. Jako profesionální vyjednavač zastupuji klienty od složitých obchodních kontraktů po řešení krizových sporů, kde rozhoduje know-how, strategie a&nbsp;chladná hlava. Pokud nevyjednávám přímo za vás, připravím vás nebo váš tým tak, abyste už nikdy nenechali peníze na stole zbytečně.</p>
-    <a class="odkaz-sipka" href="{{ url('o-mne') }}">Kdo jsem a&nbsp;kde jsem působil</a>
+<section class="cisla-pas" aria-labelledby="h-cisla">
+  <div class="wrap">
+    <h2 id="h-cisla" class="cisla-h">Výsledky z&nbsp;reálných zakázek</h2>
+    <ul class="cisla" role="list">
+      {% for c in [o.cisla[1], o.cisla[2], o.cisla[0], o.cisla[3]] %}
+      <li><span class="cislo">{{ c.hodnota }}</span><span class="cislo-co">{{ c.co }}</span><span class="cislo-pozn">{{ c.pozn }}</span></li>
+      {% endfor %}
+    </ul>
   </div>
 </section>
 
-<section class="sekce sekce--media" aria-labelledby="h-media">
-  <div class="wrap">
-    <div class="hlava-sekce hlava-sekce--radek">
-      <h2 id="h-media" class="h-velky">V&nbsp;médiích</h2>
-      <p class="perex">O&nbsp;vyjednávání mluvím v&nbsp;televizi i&nbsp;v&nbsp;podcastech. Nejčastěji o&nbsp;tom, jak si říct o&nbsp;lepší cenu.</p>
+<section class="sekce vysledky" aria-labelledby="h-kotvy">
+  <div class="wrap vysledky-in">
+    <div class="vysledky-text">
+      <p class="nadtitul">První nabídka a&nbsp;dohoda</p>
+      <h2 id="h-kotvy" class="h2">Kam se posunula cena</h2>
+      <p class="perex">Každý řádek ukazuje, kde začala první nabídka protistrany a&nbsp;kde skončila vyjednaná dohoda. Při prodeji chcete jít nahoru, při nákupu dolů.</p>
+      <p class="pozn">Konkrétní detaily sdílím osobně, podle kontextu zakázky.</p>
+      <a class="odkaz-sipka" href="{{ url('reference') }}">Všechny výsledky a&nbsp;reference</a>
     </div>
-    {% include "_media.html" %}
+    {% include "_kotvy.html" %}
   </div>
 </section>
 
-<section class="sekce sekce--reference" aria-labelledby="h-ref">
+<section class="sekce sekce--bila postup-sekce" aria-labelledby="h-postup">
   <div class="wrap">
-    <h2 id="h-ref" class="h-velky">Co říkají klienti</h2>
-    <div class="ref-trojice">
-      {% for c in [o.citace[0], o.citace[3], o.citace[2]] %}
-      <figure class="ref{% if loop.first %} ref--velka{% endif %}">
+    <div class="hlava hlava--radek">
+      <div>
+        <p class="nadtitul">Postup</p>
+        <h2 id="h-postup" class="h2">Jak spolupráce probíhá</h2>
+      </div>
+      <p class="perex">Od prvního rozhovoru po podpis. U&nbsp;každého kroku víte, co se děje a&nbsp;proč.</p>
+    </div>
+    <ol class="postup" role="list">
+      <li><span class="postup-c">1</span><h3>Pochopení situace</h3><p>Zmapuji cíle, prostor pro dohodu a&nbsp;klíčové proměnné.</p></li>
+      <li><span class="postup-c">2</span><h3>Strategie a&nbsp;příprava</h3><p>Připravím scénáře, argumentaci a&nbsp;doporučení pro klíčové momenty.</p></li>
+      <li><span class="postup-c">3</span><h3>Vyjednávání</h3><p>Vstoupím do jednání po vašem boku, nebo vás v&nbsp;něm přímo zastoupím.</p></li>
+      <li><span class="postup-c">4</span><h3>Výsledek</h3><p>Dosáhneme vašeho cíle. Bez chyb a&nbsp;zbytečných ústupků.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sekce osobne" aria-labelledby="h-osobne">
+  <div class="wrap osobne-in">
+    <figure class="osobne-foto">
+      <span class="osobne-ram">{{ img('portret.jpg', 'Ondřej Vojáček, portrét', sizes='(min-width: 64rem) 40vw, 100vw', styl='object-position: 50% 25%') }}</span>
+      <figcaption>doc. Ing. Ondřej Vojáček, Ph.D.</figcaption>
+    </figure>
+    <div class="osobne-text">
+      <blockquote class="velka-citace"><p>„Většina lidí nepřichází o&nbsp;peníze kvůli slabé pozici, ale proto, že podcenili přípravu a&nbsp;neznají hru, kterou protistrana hraje.“</p></blockquote>
+      <h2 id="h-osobne" class="h3">Proč klienti svěřují klíčová jednání do mých rukou</h2>
+      <p>Spojuji 17&nbsp;let tvrdé praxe s&nbsp;metodami Harvardu a&nbsp;FBI. Jako profesionální vyjednavač zastupuji klienty od složitých obchodních kontraktů po řešení krizových sporů, kde rozhoduje know-how, strategie a&nbsp;chladná hlava. Pokud nevyjednávám přímo za vás, připravím vás nebo váš tým tak, abyste už nikdy nenechali peníze na stole zbytečně.</p>
+      <div class="osobne-pusobil">
+        <p class="mala-hlava">Kde jsem působil</p>
+        <ul role="list">{% for p in o.pusobil %}<li>{{ p }}</li>{% endfor %}</ul>
+      </div>
+      <a class="odkaz-sipka" href="{{ url('o-mne') }}">Více o&nbsp;mně</a>
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--bila reference-sekce" aria-labelledby="h-ref">
+  <div class="wrap">
+    <div class="hlava hlava--radek">
+      <div>
+        <p class="nadtitul">Reference</p>
+        <h2 id="h-ref" class="h2">Co říkají klienti</h2>
+      </div>
+      <a class="odkaz-sipka" href="{{ url('reference') }}">Všech {{ o.citace|length }} referencí</a>
+    </div>
+    <div class="citace">
+      {% for c in [o.citace[3], o.citace[0], o.citace[1]] %}
+      <figure class="ref{% if loop.first %} ref--hlavni{% endif %}">
         <blockquote><p>„{{ c.text }}“</p></blockquote>
         <figcaption><strong>{{ c.jmeno }}</strong><span>{{ c.role }}</span></figcaption>
       </figure>
       {% endfor %}
     </div>
-    <p class="loga-nadpis">Vyjednával jsem pro firmy a&nbsp;instituce, mezi nimi</p>
-    {% include "_loga.html" %}
+    <div class="loga-blok">
+      <p class="mala-hlava">Vyjednával jsem pro firmy a&nbsp;instituce, mezi nimi</p>
+      {% include "_loga.html" %}
+    </div>
   </div>
 </section>
 
-{% include "_cta.html" %}
+<section class="sekce media-sekce" aria-labelledby="h-media">
+  <div class="wrap">
+    <div class="hlava hlava--radek">
+      <div>
+        <p class="nadtitul">Média a&nbsp;publikace</p>
+        <h2 id="h-media" class="h2">V&nbsp;médiích i&nbsp;v&nbsp;odborném tisku</h2>
+      </div>
+      <p class="perex">O&nbsp;vyjednávání mluvím v&nbsp;televizi i&nbsp;v&nbsp;podcastech. Nejčastěji o&nbsp;tom, jak si říct o&nbsp;lepší cenu.</p>
+    </div>
+    {% include "_media.html" %}
+    <div class="publikace-blok">
+      <p class="mala-hlava">Akademické publikace v&nbsp;top světových žurnálech</p>
+      <ul class="publikace" role="list">
+        {% for p in o.publikace %}
+        <li><a href="{{ p.url }}" rel="noopener" target="_blank"><span class="pub-zurnal">{{ p.zurnal }}</span><span class="pub-if">Impact factor {{ p['if'] }}</span><span class="pub-otevrit">Otevřít článek</span></a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="kontakt-sekce" id="kontakt" aria-labelledby="h-kontakt">
+  <div class="wrap kontakt-in">
+    <div class="kontakt-text">
+      <p class="nadtitul nadtitul--svetly">Kontakt</p>
+      <h2 id="h-kontakt" class="h2">Popište mi situaci. Navrhnu další krok.</h2>
+      <p class="perex">Ať hledáte zastoupení, přípravu na jednání nebo trénink, začneme krátkým rozhovorem. Společně určíme, jaký formát spolupráce dává smysl.</p>
+      <dl class="kontakt-udaje">
+        <div><dt>Telefon</dt><dd><a href="tel:+420731407976">+420 731 407 976</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></dd></div>
+        <div><dt>Adresa</dt><dd>Krumlovská 527/4, 140 00 Praha 4 – Michle</dd></div>
+      </dl>
+    </div>
+    <div class="kontakt-form">
+      <h3 class="kontakt-form-h">S&nbsp;čím potřebujete pomoct?</h3>
+      {% include "_formular.html" %}
+    </div>
+  </div>
+</section>
 {% endblock %}

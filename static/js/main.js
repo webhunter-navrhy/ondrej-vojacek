@@ -14,56 +14,6 @@
     });
   }
 
-  // Signature: plánek stolu – kdo kde sedí
-  document.querySelectorAll('[data-plan]').forEach(function (plan) {
-    var svgs = Array.prototype.slice.call(plan.querySelectorAll('svg.stul'));
-    var casPohyb = null;
-    var tabs = Array.prototype.slice.call(plan.querySelectorAll('[role="tab"]'));
-    function vyber(tab, fokus) {
-      tabs.forEach(function (t) {
-        var ano = t === tab;
-        t.setAttribute('aria-selected', String(ano));
-        t.tabIndex = ano ? 0 : -1;
-        var p = document.getElementById(t.getAttribute('aria-controls'));
-        if (p) {
-          p.hidden = !ano;
-          if (ano && svgs.length) {
-            var stav = t.getAttribute('data-stav'), popis = p.getAttribute('data-popis');
-            svgs.forEach(function (svg) {
-              if (svg.getAttribute('data-stav') !== stav) {
-                svg.classList.remove('pohyb'); void svg.getBoundingClientRect(); svg.classList.add('pohyb');
-              }
-              svg.setAttribute('data-stav', stav);
-              if (popis) svg.setAttribute('aria-label', popis);
-            });
-            clearTimeout(casPohyb);
-            casPohyb = setTimeout(function () { svgs.forEach(function (svg) { svg.classList.remove('pohyb'); }); }, 700);
-          }
-        }
-      });
-      if (fokus) tab.focus();
-    }
-    tabs.forEach(function (t, i) {
-      t.addEventListener('click', function () { vyber(t); });
-      t.addEventListener('keydown', function (e) {
-        var n = null;
-        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') n = tabs[(i + 1) % tabs.length];
-        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') n = tabs[(i - 1 + tabs.length) % tabs.length];
-        else if (e.key === 'Home') n = tabs[0];
-        else if (e.key === 'End') n = tabs[tabs.length - 1];
-        if (n) { e.preventDefault(); vyber(n, true); }
-      });
-    });
-  });
-
-  // Plánek v úvodu podstránky: figury přijdou dveřmi na svá místa
-  var vstupy = document.querySelectorAll('.stul[data-vstup]');
-  if (vstupy.length) {
-    setTimeout(function () {
-      vstupy.forEach(function (svg) { svg.removeAttribute('data-vstup'); svg.classList.add('pohyb'); setTimeout(function () { svg.classList.remove('pohyb'); }, 700); });
-    }, 450);
-  }
-
   // Kotvy: pruh se natáhne od první nabídky k dohodě
   var kotvy = document.querySelectorAll('.kotva');
   if (kotvy.length) {

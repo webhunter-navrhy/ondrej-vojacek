@@ -1,5 +1,4 @@
 {% extends "_base.html" %}
-{% from "_stul.html" import stul %}
 {% set titulek = 'Vyjednávání za vás, po vašem boku i příprava – Ondřej Vojáček' %}
 {% set popis = 'Zastupuji klienty v obchodních, cenových a strategických jednáních a při řešení sporů. Vyjednávám za vás, po vašem boku, nebo vás připravím.' %}
 {% set cesta = 'vyjednavani/' %}
@@ -11,10 +10,6 @@
 {% set ph_foto = 'vyjednavani.jpg' %}
 {% set ph_alt = 'Ondřej Vojáček vysvětluje gestem postup jednání' %}
 {% set ph_pozice = '50% 35%' %}
-{% set ph_vedle %}<figure class="vedle-karta vedle-plan">
-  {{ stul('za', 'Plánek: u stolu proti protistraně sedí Ondřej Vojáček, vy jste mimo místnost a průběžně dostáváte informace.', mobil=false, vstup=true) }}
-  <figcaption><b>Za vás</b><span>U stolu sedím já. Vy máte čas na svůj byznys a&nbsp;rozhodujete o&nbsp;tom podstatném.</span></figcaption>
-</figure>{% endset %}
 {% block obsah %}
 {% include "_podhero.html" %}
 
@@ -22,12 +17,12 @@
   <div class="wrap">
     <div class="hlava-sekce hlava-sekce--radek">
       <h2 id="h-formy" class="h-velky">Tři nejčastější formy spolupráce</h2>
-      <p class="perex">Rozdíl je v&nbsp;tom, kdo sedí u&nbsp;stolu. Plánek u&nbsp;každé formy ukazuje, kde jste vy a&nbsp;kde já.</p>
+      <p class="perex">Rozdíl je v&nbsp;tom, kdo jedná s&nbsp;protistranou. Formu vybíráme podle situace, vztahu s&nbsp;protistranou a&nbsp;toho, kolik je ve hře.</p>
     </div>
     <div class="formy">
       {% for f, kotva, delsi in [(o.formy[0], 'za-vas', 'Převezmu plnou zodpovědnost za proces a vyjednávám přímo za vás. Ideální volba, když potřebujete odclonit emoce, vytvořit taktický odstup od protistrany nebo naplno využít sílu profesionálního vyjednavače.'), (o.formy[2], 'pripravim-vas', 'Společně zanalyzujeme situaci, vytvoříme robustní strategii (vč. BATNA) a natrénujeme argumentaci. K jednacímu stolu jste připraveni využít nově nabyté know-how a znáte taktiku, se kterou převezmete kontrolu.'), (o.formy[1], 'po-boku', 'Sedím u jednacího stolu s vámi jako taktický poradce a partner. Kombinujeme vaši perfektní znalost produktu nebo oboru s profesionální vyjednávací strategií a v klíčových momentech mohu převzít iniciativu.')] %}
       <article class="forma" id="{{ kotva }}">
-        <div class="forma-plan">{{ stul(f.id, 'Plánek: ' ~ f.stul, maly=true) }}</div>
+        <span class="forma-c">{{ ['I.', 'II.', 'III.'][loop.index0] }}</span>
         <div class="forma-text">
           <h3 class="h-stredni">{{ f.nazev }}</h3>
           <p>{{ delsi }}</p>
