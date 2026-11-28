@@ -766,3 +766,7 @@ ul.pusobil li { padding: 13px 0; border-bottom: 1px solid var(--cara); font: 400
   .paticka-nav a, .paticka-kontakt a { min-width: 44px; }
   .paticka-pravni a { display: inline-flex; align-items: center; min-height: 40px; }
 }
+.past input { width: 1px; height: 1px; padding: 0; border: 0; }
+@media (max-width: 640px) {
+  .kontakt-udaje dd a { display: inline-flex; align-items: center; min-height: 40px; margin-block: -10px; }
+}
