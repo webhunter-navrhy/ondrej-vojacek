@@ -625,3 +625,6 @@ ul.pusobil li { padding: 13px 0; border-bottom: 1px solid var(--cara); font: 400
   .logo-jmeno { font-size: 1.15rem; }
   .logo-role { font-size: .5rem; letter-spacing: .08em; }
 }
+@media (max-width: 1023px) {
+  .odkaz-sipka { padding-block: 9px; }
+}
