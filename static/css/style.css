@@ -758,3 +758,11 @@ ul.pusobil li { padding: 13px 0; border-bottom: 1px solid var(--cara); font: 400
 .oblasti-sekce .oblast-pro { color: var(--inkoust); padding-top: 22px; border-top: 1px solid var(--cara-b); }
 .oblasti-sekce .oblast-pro span { color: var(--modra); }
 .oblast-odkaz { align-self: flex-start; margin-top: 18px; }
+
+/* kolo 4: dotykové cíle na mobilu */
+.past { width: 1px; height: 1px; overflow: hidden; }
+@media (max-width: 640px) {
+  .lista a { display: inline-flex; align-items: center; min-height: 40px; }
+  .paticka-nav a, .paticka-kontakt a { min-width: 44px; }
+  .paticka-pravni a { display: inline-flex; align-items: center; min-height: 40px; }
+}
