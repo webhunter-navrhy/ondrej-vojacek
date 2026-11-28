@@ -613,3 +613,15 @@ ul.pusobil li { padding: 13px 0; border-bottom: 1px solid var(--cara); font: 400
 .forma-stul { font-size: .9rem; padding-top: 14px; border-top: 1px solid var(--cara-b); }
 .forma-stul strong { color: var(--inkoust); }
 @media (max-width: 1023px) { .str-vyjednavani .formy { grid-template-columns: 1fr; } .str-vyjednavani .forma { padding: 28px 0 4px !important; border-left: 0 !important; margin-top: 0 !important; } .str-vyjednavani .forma + .forma { border-top: 1px solid var(--cara-b); margin-top: 24px !important; } }
+@media (max-width: 640px) {
+  .menu-tlac { min-width: 44px; min-height: 44px; justify-content: center; padding: 0 12px; flex: none; }
+  .lista-kontakt a { display: inline-flex; align-items: center; min-height: 40px; }
+  .logo { min-width: 0; flex: 1 1 auto; min-height: 44px; }
+}
+@media (max-width: 380px) {
+  .logo { gap: 10px; }
+  .logo img { width: 32px; }
+  .logo-text { padding-left: 10px; }
+  .logo-jmeno { font-size: 1.15rem; }
+  .logo-role { font-size: .5rem; letter-spacing: .08em; }
+}
