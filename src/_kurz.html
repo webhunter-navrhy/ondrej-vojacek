@@ -1,0 +1,124 @@
+{% extends "_base.html" %}
+{# Detail jednoho tréninku: build.py renderuje pro každou položku _data/kurzy.json → /treninky/<slug>/ #}
+{% set titulek = kurz.nazev ~ ' – ' ~ kurz.forma ~ ' – Ondřej Vojáček' %}
+{% set popis = kurz.perex %}
+{% set cesta = 'treninky/' ~ kurz.slug ~ '/' %}
+{% set stranka = 'treninky' %}
+{% set o = data.obsah %}
+{% block obsah %}
+<section class="podhero kurz-hero" aria-labelledby="h1">
+  <div class="wrap podhero-in">
+    <div class="podhero-text">
+      <nav class="drobky" aria-label="Drobečková navigace"><a href="{{ url('treninky') }}">Tréninky</a><span aria-hidden="true">/</span><span>{{ kurz.forma }}</span></nav>
+      <h1 id="h1" class="podhero-h">{{ kurz.nazev }}</h1>
+      <div class="podhero-dole">
+        <p class="perex perex--velky">{{ kurz.perex }}</p>
+        <dl class="kurz-rychle">
+          <div><dt>Délka</dt><dd>{{ kurz.delka }}</dd></div>
+          <div><dt>Cena</dt><dd>{{ kurz.cena }}</dd></div>
+          <div><dt>Skupina</dt><dd>{{ kurz.skupina }}</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="pas-foto">{{ img(kurz.foto, kurz.alt, sizes='100vw', styl='object-position:' ~ kurz.pozice) }}</div>
+
+<section class="sekce" aria-labelledby="h-o-kurzu">
+  <div class="wrap kurz-telo">
+    <div class="kurz-uvod">
+      <h2 id="h-o-kurzu" class="h-velky">O tréninku</h2>
+      {% for t in kurz.texty %}<p{% if loop.first %} class="perex"{% endif %}>{{ t }}</p>{% endfor %}
+      <dl class="kurz-pro">
+        {% if kurz.temata %}<div><dt>Témata</dt><dd>{{ kurz.temata }}</dd></div>{% endif %}
+        <div><dt>Pro koho</dt><dd>{{ kurz.pro_koho }}</dd></div>
+      </dl>
+    </div>
+
+    <aside class="kurz-karta" aria-label="Shrnutí tréninku">
+      <p class="kurz-karta-forma">{{ kurz.forma }}</p>
+      <dl>
+        <div><dt>Délka</dt><dd>{{ kurz.delka }}</dd></div>
+        <div><dt>Cena</dt><dd>{{ kurz.cena }}</dd></div>
+        <div><dt>Skupina</dt><dd>{{ kurz.skupina }}</dd></div>
+      </dl>
+      {% if kurz.terminy|default(false) %}
+      <p class="kurz-karta-h">Nejbližší termíny</p>
+      <ul class="kurz-terminy" role="list">
+        {% for t in o.terminy %}<li><span>{{ t.data }}</span><small>{{ t.misto }} · <b{% if 'Volná' in t.stav %} class="malo"{% endif %}>{{ t.stav }}</b></small></li>{% endfor %}
+      </ul>
+      {% endif %}
+      <a class="tlac kurz-karta-tlac" href="{{ url('kontakt') }}">{{ kurz.cta }}</a>
+      {% if kurz.terminy|default(false) %}<a class="odkaz-sipka" href="https://umenidohody.cz" rel="noopener">Přihláška na umenidohody.cz</a>{% endif %}
+      <a class="odkaz-sipka" href="tel:+420731407976">+420 731 407 976</a>
+    </aside>
+
+    <div class="kurz-zmeny">
+      <h2 class="h-stredni">Co se změní po absolvování tréninku</h2>
+      <ul class="zmeny-seznam zmeny-seznam--2" role="list">{% for z in kurz.zmeny %}<li>{{ z }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--papir2" aria-labelledby="h-moduly">
+  <div class="wrap">
+    <h2 id="h-moduly" class="h-velky hlava-mezera">Hlavní moduly</h2>
+    <ol class="kurz-moduly" role="list">
+      {% for m in kurz.moduly %}
+      <li class="kurz-modul">
+        <span class="kurz-modul-c" aria-hidden="true">{{ '%02d'|format(loop.index) }}</span>
+        <h3 class="h-stredni">{{ m.nazev }}</h3>
+        <ul class="seznam-cary" role="list">{% for b in m.body %}<li>{{ b }}</li>{% endfor %}</ul>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="sekce" aria-label="Praktické informace a přínosy">
+  <div class="wrap kurz-info">
+    <div>
+      <h2 class="h-maly">Praktické informace</h2>
+      <ul class="seznam-cary kurz-seznam" role="list">{% for p in kurz.prakticke %}<li>{{ p|safe }}</li>{% endfor %}</ul>
+    </div>
+    <div>
+      <h2 class="h-maly">Co získáte</h2>
+      <ul class="seznam-cary kurz-seznam kurz-seznam--plus" role="list">{% for p in kurz.ziskate %}<li>{{ p|safe }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--papir2" aria-labelledby="h-absolventi">
+  <div class="wrap">
+    <h2 id="h-absolventi" class="h-velky hlava-mezera">Co říkají absolventi</h2>
+    <div class="citace">
+      {% for c in o.citace|selectattr('typ','equalto','trénink')|list %}
+      <figure class="ref">
+        <blockquote><p>„{{ c.text }}“</p></blockquote>
+        <figcaption><strong>{{ c.jmeno }}</strong><span>{{ c.role }}</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce" aria-labelledby="h-dalsi">
+  <div class="wrap">
+    <h2 id="h-dalsi" class="h-velky hlava-mezera">Další tréninky</h2>
+    <ul class="kurz-dalsi" role="list">
+      {% for k in data.kurzy if k.slug != kurz.slug %}
+      <li><a href="{{ url('treninky/' ~ k.slug) }}">
+        <span class="kurz-dalsi-forma">{{ k.forma }}</span>
+        <strong>{{ k.nazev }}</strong>
+        <span class="kurz-dalsi-param">{{ k.delka }} · {{ k.cena }}</span>
+      </a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% set cta_nadpis = 'Máte zájem o tento trénink?' %}
+{% set cta_text = 'Napište mi, kdo bude trénovat a jaká jednání vás čekají. Ozvu se a domluvíme termín i podobu tréninku.' %}
+{% set cta_tlac = kurz.cta %}
+{% include "_cta.html" %}
+{% endblock %}

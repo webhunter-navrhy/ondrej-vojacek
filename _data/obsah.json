@@ -285,7 +285,8 @@
     "Heuristiky, kognitivní biasy a práce s emocemi",
     "Obrana proti tvrdým taktikám, nátlaku a manipulaci",
     "Simulace na míru vašemu oboru"
-   ]
+   ],
+   "slug": "firemni-trenink"
   },
   {
    "nazev": "Cenová jednání a obrana proti tlaku",
@@ -304,7 +305,8 @@
     "Jak ovlivnit vnímání ceny dříve, než padne první číslo",
     "10 zásad profesionálního ústupku včetně nácviku",
     "Jak získat zákazníky jinak než slevou"
-   ]
+   ],
+   "slug": "vyjednavani-o-cenach"
   },
   {
    "nazev": "Strategické a krizové vyjednávání pro management",
@@ -323,7 +325,8 @@
     "Taktická empatie: zrcadlení a kalibrované otázky",
     "Práce s BATNA jako skrytou silou a tvorba páky",
     "Zvládání ultimát typu „ber, nebo nech ležet“"
-   ]
+   ],
+   "slug": "krizove-vyjednavani"
   }
  ],
  "verejny_moduly": [

@@ -5,7 +5,7 @@
       <h2 id="h-cta" class="h-velky">{{ cta_nadpis|default('Řešíte důležité jednání, nebo chcete posunout svůj tým?') }}</h2>
       <p>{{ cta_text|default('Ozvěte se. Navrhnu, zda je pro vás vhodnější zastoupení, strategická příprava, nebo trénink na míru.') }}</p>
       <div class="tlacitka">
-        <a class="tlac tlac--svetly" href="{{ url('kontakt') }}">Popsat situaci</a>
+        <a class="tlac tlac--svetly" href="{{ url('kontakt') }}">{{ cta_tlac|default('Popsat situaci') }}</a>
         <a class="odkaz-sipka odkaz-sipka--svetly" href="tel:+420731407976">Zavolat +420 731 407 976</a>
       </div>
     </div>

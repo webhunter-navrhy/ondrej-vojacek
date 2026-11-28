@@ -37,16 +37,19 @@
 <section class="sekce sekce--papir2" aria-labelledby="h-oblasti">
   <div class="wrap">
     <h2 id="h-oblasti" class="h-velky">Často řeším tyto 3&nbsp;oblasti</h2>
-    <div class="oblasti">
+    <div class="oblasti-radky">
       {% for ob in o.oblasti %}
-      <article class="oblast">
-        <h3 class="h-stredni">{{ ob.nazev }}</h3>
-        <p>{{ ob.text }}</p>
-        <div class="oblast-sl">
-          <h4>Typické situace</h4>
+      <article class="oblast-radek">
+        <div class="oblast-radek-hlava">
+          <span class="oblast-radek-c">0{{ loop.index }}</span>
+          <h3 class="h-stredni">{{ ob.nazev }}</h3>
+          <p>{{ ob.text }}</p>
+          <p class="oblast-radek-pro"><span>S&nbsp;kým pracuji</span>{{ ob.klienti }}</p>
+        </div>
+        <div class="oblast-radek-pripady">
+          <p class="mala-hlava">Typické situace</p>
           <ul role="list" class="seznam-cary">{% for p in ob.pripady %}<li>{{ p }}</li>{% endfor %}</ul>
         </div>
-        <p class="oblast-pro"><span>S&nbsp;kým pracuji:</span> {{ ob.klienti }}</p>
       </article>
       {% endfor %}
     </div>

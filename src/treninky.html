@@ -53,7 +53,7 @@
       </ul>
       <div class="tlacitka">
         <a class="tlac" href="https://umenidohody.cz" rel="noopener">Přihláška na umenidohody.cz</a>
-        <a class="odkaz-sipka" href="{{ url('kontakt') }}">Zeptat se na termín</a>
+        <a class="odkaz-sipka" href="{{ url('treninky/verejny-trenink') }}">Detail tréninku</a>
       </div>
     </div>
     <div class="verejny-moduly">
@@ -97,6 +97,7 @@
           <ol class="program-moduly" role="list">{% for m in p.moduly %}<li>{{ m }}</li>{% endfor %}</ol>
           <ul class="seznam-cary" role="list">{% for b in p.body %}<li>{{ b }}</li>{% endfor %}</ul>
         </div>
+        <a class="odkaz-sipka program-odkaz" href="{{ url('treninky/' ~ p.slug) }}">Celý program tréninku</a>
       </article>
       {% endfor %}
     </div>
@@ -111,7 +112,10 @@
       <h2 id="h-individualni" class="h-velky">Příprava šitá na míru jednomu člověku</h2>
       <p class="perex">Tréninkem prošli CEO, top manažeři, jednatelé, majitelé firem i&nbsp;freelanceři. Obvykle ve třech odpoledních blocích.</p>
       <p>První den sedíme spolu a rozebíráme, jak vyjednáváte vy. Druhý a třetí den už vyjednáváte: na každý den vás spojím do dvojice s dalším účastníkem. Vyberu toho, kdo pro vás bude opravdu „tvrdý oříšek“.</p>
-      <a class="tlac" href="{{ url('kontakt') }}">Domluvit individuální trénink</a>
+      <div class="tlacitka">
+        <a class="tlac" href="{{ url('kontakt') }}">Domluvit individuální trénink</a>
+        <a class="odkaz-sipka" href="{{ url('treninky/individualni-trenink') }}">Detail tréninku</a>
+      </div>
     </div>
     <ol class="kroky kroky--svisle" role="list">
       {% for m in o.individualni_moduly %}
@@ -139,7 +143,21 @@
   </div>
 </section>
 
-<section class="sekce" aria-labelledby="h-faq">
+<section class="sekce" aria-labelledby="h-absolventi">
+  <div class="wrap">
+    <h2 id="h-absolventi" class="h-velky hlava-mezera">Co říkají absolventi</h2>
+    <div class="citace">
+      {% for c in o.citace|selectattr('typ','equalto','trénink')|list %}
+      <figure class="ref">
+        <blockquote><p>„{{ c.text }}“</p></blockquote>
+        <figcaption><strong>{{ c.jmeno }}</strong><span>{{ c.role }}</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--papir2" aria-labelledby="h-faq">
   <div class="wrap faq">
     <h2 id="h-faq" class="h-velky">Časté otázky</h2>
     <div class="faq-seznam">

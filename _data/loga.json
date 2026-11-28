@@ -3,96 +3,112 @@
   "soubor": "img/loga/cvut.png",
   "alt": "Fakulta strojní ČVUT v Praze",
   "w": 254,
-  "h": 96
+  "h": 96,
+  "sw": 90
  },
  {
   "soubor": "img/loga/czech-coal.png",
   "alt": "Czech Coal",
   "w": 322,
-  "h": 96
+  "h": 96,
+  "sw": 100
  },
  {
   "soubor": "img/loga/teplarenske-sdruzeni.png",
   "alt": "Teplárenské sdružení ČR",
   "w": 420,
-  "h": 50
+  "h": 50,
+  "sw": 128
  },
  {
   "soubor": "img/loga/lesy-cr.png",
   "alt": "Lesy ČR",
   "w": 255,
-  "h": 96
+  "h": 96,
+  "sw": 90
  },
  {
   "soubor": "img/loga/mpo.png",
   "alt": "Ministerstvo průmyslu a obchodu",
   "w": 203,
-  "h": 96
+  "h": 96,
+  "sw": 82
  },
  {
   "soubor": "img/loga/cerge-ei.png",
   "alt": "CERGE-EI",
   "w": 253,
-  "h": 96
+  "h": 96,
+  "sw": 90
  },
  {
   "soubor": "img/loga/kb.png",
   "alt": "Komerční banka",
   "w": 266,
-  "h": 96
+  "h": 96,
+  "sw": 92
  },
  {
   "soubor": "img/loga/wood-company.png",
   "alt": "WOOD & Company",
   "w": 234,
-  "h": 96
+  "h": 96,
+  "sw": 87
  },
  {
   "soubor": "img/loga/lagardere.png",
   "alt": "Lagardère",
   "w": 348,
-  "h": 96
+  "h": 96,
+  "sw": 103
  },
  {
   "soubor": "img/loga/digiteq.png",
   "alt": "Digiteq Automotive",
   "w": 420,
-  "h": 72
+  "h": 72,
+  "sw": 126
  },
  {
   "soubor": "img/loga/fidurock.png",
   "alt": "Fidurock",
   "w": 420,
-  "h": 69
+  "h": 69,
+  "sw": 128
  },
  {
   "soubor": "img/loga/schott.png",
   "alt": "Schott",
   "w": 279,
-  "h": 96
+  "h": 96,
+  "sw": 94
  },
  {
   "soubor": "img/loga/cpi-pg.png",
   "alt": "CPI Property Group",
   "w": 96,
-  "h": 96
+  "h": 96,
+  "sw": 60
  },
  {
   "soubor": "img/loga/alltube.png",
   "alt": "Alltube",
   "w": 385,
-  "h": 96
+  "h": 96,
+  "sw": 108
  },
  {
   "soubor": "img/loga/assetio.png",
   "alt": "Assetio",
   "w": 267,
-  "h": 96
+  "h": 96,
+  "sw": 92
  },
  {
   "soubor": "img/loga/tarpan.png",
   "alt": "Tarpan",
   "w": 82,
-  "h": 96
+  "h": 96,
+  "sw": 56
  }
 ]

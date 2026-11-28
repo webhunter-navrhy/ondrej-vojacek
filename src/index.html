@@ -52,8 +52,8 @@
           <p class="oblast-c">0{{ loop.index }}</p>
           <h3 class="oblast-h">{{ ob.nazev }}</h3>
           <p class="oblast-text">{{ ob.text }}</p>
-          <ul class="oblast-pripady" role="list">{% for p in ob.pripady[:4] %}<li>{{ p }}</li>{% endfor %}</ul>
           <p class="oblast-pro"><span>S&nbsp;kým pracuji</span>{{ ob.klienti }}</p>
+          <a class="odkaz-sipka oblast-odkaz" href="{{ url('vyjednavani') }}#h-oblasti">Typické situace</a>
         </div>
       </article>
       {% endfor %}

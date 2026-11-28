@@ -64,6 +64,12 @@
         {% for n in site.nav %}<li><a href="{{ url(n.href) }}">{{ n.text }}</a></li>{% endfor %}
       </ul>
     </nav>
+    <nav class="paticka-nav" aria-label="Tréninky">
+      <p class="paticka-nadpis">Tréninky</p>
+      <ul role="list">
+        {% for k in data.kurzy %}<li><a href="{{ url('treninky/' ~ k.slug) }}">{{ k.kratky }}</a></li>{% endfor %}
+      </ul>
+    </nav>
     <div class="paticka-kontakt">
       <p class="paticka-nadpis">Kontakt</p>
       <p><a href="tel:+420731407976">+420 731 407 976</a><br><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></p>

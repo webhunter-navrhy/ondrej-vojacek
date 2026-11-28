@@ -214,6 +214,19 @@ def main():
         with open(vystup, "w", encoding="utf-8") as fh:
             fh.write(kod)
 
+    # detail každého kurzu: src/_kurz.html × _data/kurzy.json -> dist/treninky/<slug>/
+    if os.path.exists(os.path.join(SRC, "_kurz.html")) and "kurzy" in data:
+        tpl = env.get_template("_kurz.html")
+        kurzy = data["kurzy"]
+        for i, k in enumerate(kurzy):
+            obr.reset()
+            kod = typografie(tpl.render(kurz=k, pred=kurzy[i - 1], po=kurzy[(i + 1) % len(kurzy)]))
+            cil = os.path.join(DIST, "treninky", k["slug"])
+            os.makedirs(cil, exist_ok=True)
+            with open(os.path.join(cil, "index.html"), "w", encoding="utf-8") as fh:
+                fh.write(kod)
+            stranky.append(f"treninky/{k['slug']}/")
+
     # robots, sitemap, CNAME
     navrh = bool(site.get("navrh"))
     with open(os.path.join(DIST, "robots.txt"), "w") as fh:

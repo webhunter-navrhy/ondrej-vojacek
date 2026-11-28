@@ -29,7 +29,7 @@
 
 <section class="sekce sekce--uzka" aria-labelledby="h-dalsi-cisla">
   <div class="wrap">
-    <h2 id="h-dalsi-cisla" class="h-stredni">Další čísla z&nbsp;reálných zakázek</h2>
+    <h2 id="h-dalsi-cisla" class="h-stredni hlava-mezera">Další čísla z&nbsp;reálných zakázek</h2>
     <ul class="cisla cisla--vsechna" role="list">
       {% for c in o.cisla %}
       <li><span class="cislo">{{ c.hodnota }}</span><span class="cislo-co">{{ c.co }}</span><span class="cislo-pozn">{{ c.pozn }}</span></li>
@@ -66,8 +66,9 @@
       </div>
     </div>
     <div class="citace">
-      {% for c in o.citace %}
-      <figure class="ref{% if c.text|length > 160 %} ref--dlouha{% endif %}" data-typ="{{ 'trenink' if c.typ == 'trénink' else 'jednani' }}">
+      {% set siroka = o.citace|selectattr('typ','equalto','u stolu')|list %}
+      {% for c in siroka + o.citace|rejectattr('typ','equalto','u stolu')|list %}
+      <figure class="ref{% if c.typ == 'u stolu' %} ref--siroka{% endif %}" data-typ="{{ 'trenink' if c.typ == 'trénink' else 'jednani' }}">
         <blockquote><p>„{{ c.text }}“</p></blockquote>
         <figcaption><strong>{{ c.jmeno }}</strong><span>{{ c.role }}</span><span class="ref-typ">{{ 'trénink' if c.typ == 'trénink' else 'u jednacího stolu' }}</span></figcaption>
       </figure>

@@ -1,0 +1,409 @@
+[
+  {
+    "slug": "verejny-trenink",
+    "nazev": "Strategie a psychologie vyjednávání",
+    "forma": "Veřejný trénink",
+    "kratky": "Veřejný trénink",
+    "foto": "treninky.jpg",
+    "alt": "Ondřej Vojáček vede veřejný trénink vyjednávání",
+    "pozice": "50% 40%",
+    "perex": "Třídenní intenzivní trénink, po kterém přestanete zbytečně ustupovat a odnesete si víc z každého vyjednávání.",
+    "texty": [
+      "Trénink je postavený na mé praxi a metodách Harvardu, FBI a Yale University. Osvojíte si nejlepší postupy, které vás dovedou k výsledku i za nepříznivé situace. Získáte nadhled a zvýšíte kontrolu nad sebou i protistranou.",
+      "Kurz je postavený na praktických a detailních simulacích vyjednávání. Vyjednáváte ve dvojicích, vaše vyjednávání ihned do detailu rozebíráme a formulujeme účinnější postup. Neučíte se jen teoreticky, co dělat a nedělat u jednacího stolu, učíte se konkrétní a praktické postupy do nejmenšího detailu včetně zarámování do teorie harvardského a FBI vyjednávání."
+    ],
+    "temata": "Psychologie vyjednávání, techniky a strategie vyjednávání, využívání lidské iracionality, zásady cenového vyjednávání (navrhování ceny, kotvení, práce s ústupky), techniky zvládání konfliktů",
+    "pro_koho": "Pro každého, kdo chce ovládnout vyjednávání jako disciplínu.",
+    "delka": "3 dny rozložené v čase",
+    "cena": "44 000 Kč",
+    "skupina": "max. 10 účastníků",
+    "terminy": true,
+    "zmeny": [
+      "Umím rozpoznávat taktiky protistrany a umím na ně reagovat",
+      "Vím, jak se připravit, a pro jednání mám jasnou strategii",
+      "Nenechám se zahnat do kouta ani nejnáročnějším protivníkem",
+      "Umím efektivně smlouvat o ceně a zbytečně neustupovat",
+      "Vím, jak reagovat na protinávrh a bránit se nátlaku"
+    ],
+    "moduly": [
+      {
+        "nazev": "Příprava a strategie",
+        "body": [
+          "Příprava na vyjednávání krok za krokem, analýza protistrany, stanovení cílů",
+          "Tvorba robustní strategie pro složitá a komplikovaná jednání",
+          "Identifikace skutečných zájmů skrytých za pozicí protistrany",
+          "Systém a psychologie ústupků: jak správně reagovat na protinávrh",
+          "Kdy a jak si vybudovat vyjednávací „páku“ a ovládnout stůl",
+          "Tvrdé poziční vyjednávání a obrana proti němu"
+        ]
+      },
+      {
+        "nazev": "Psychologie vyjednávání",
+        "body": [
+          "Meze lidské racionality a fungování naší mysli, systém rychlý a pomalý",
+          "Základní heuristiky a kognitivní biasy a jejich využití k dosažení dohod",
+          "Práce s emocemi a jejich využití za jednacím stolem",
+          "Ohýbání reality, kotvení a konfirmační zkreslení v praxi",
+          "Psychologie ústupků: proč zbytečně ustupujeme a jak se tomu vyhnout",
+          "Čtení informací „mezi řádky“ a dalších neverbálních signálů protistrany"
+        ]
+      },
+      {
+        "nazev": "Metody vyjednávání a taktiky",
+        "body": [
+          "Obrana proti tvrdým taktikám, nátlaku a manipulaci",
+          "Techniky FBI a Harvardu pro překonání patových situací",
+          "Způsoby vyjednávání s lidmi, kteří zdánlivě vyjednávat nechtějí",
+          "Zvládání agresivity a osobních útoků s nadhledem a klidem",
+          "Principiální vyjednávání: jak zarámovat situaci ve svůj prospěch",
+          "Technika svěráku, fait accompli, zvládání slepých uliček a další techniky"
+        ]
+      },
+      {
+        "nazev": "Simulace a rozbory",
+        "body": [
+          "Intenzivní role-play a trénink reálných situací v byznysu i každodenním životě",
+          "Simulace na míru vašemu oboru a tématům, která vás pálí",
+          "Detailní rozbor vašeho postupu",
+          "Formulace účinnější strategie a doporučení pro vaše příští vyjednávání",
+          "Testování vašich reakcí pod tlakem a s omezenými informacemi",
+          "Korekce taktiky v reálném čase pro maximalizaci finančního výsledku"
+        ]
+      }
+    ],
+    "prakticke": [
+      "3 dny prezenčně",
+      "Max. 10 účastníků",
+      "Důraz na praktické simulace",
+      "Rozbory reálných cenových vyjednávání"
+    ],
+    "ziskate": [
+      "Dovednosti použitelné ihned po kurzu",
+      "Schopnost uspět za každé situace",
+      "Konzultace vašich vyjednávání",
+      "Přístup k materiálům a nástrojům"
+    ],
+    "cta": "Rezervovat místo"
+  },
+  {
+    "slug": "firemni-trenink",
+    "nazev": "Strategie a psychologie ve vyjednávání",
+    "forma": "Firemní trénink",
+    "kratky": "Firemní trénink",
+    "foto": "rozhovor.jpg",
+    "alt": "Ondřej Vojáček při rozhovoru o vyjednávání",
+    "pozice": "50% 35%",
+    "perex": "Nejoblíbenější intenzivní trénink pro váš tým, po kterém se měřitelně zlepší vaše obchodní podmínky.",
+    "texty": [
+      "Přestanete zbytečně ustupovat a odnesete si víc z každého vyjednávání. Trénink je postavený na mé praxi a nejlepších metodách Harvardu, FBI a Yale University. Osvojíte si postupy, které zvýší úspěšnost vašeho vyjednávání za každé situace: ať už jednáte o ceně, směrem do firmy, nebo o podmínkách smluv s novými zákazníky i dodavateli.",
+      "Získáte nadhled a kontrolu nad sebou i protistranou a ovládnete jednací stůl pevně, a přitom přátelsky."
+    ],
+    "temata": "Psychologie vyjednávání a využívání lidské iracionality, zásady cenového vyjednávání (navrhování ceny, kotvení, práce s ústupky), techniky zvládání konfliktů",
+    "pro_koho": "Pro každého, kdo chce ovládnout vyjednávání jako disciplínu.",
+    "delka": "2–3 dny",
+    "cena": "od 146 000 Kč",
+    "skupina": "8–16 účastníků",
+    "zmeny": [
+      "Vyjednávám systematicky s jasnou metodikou a dosahuji výsledků",
+      "Znám zásady cenového vyjednávání a umím je použít v praxi",
+      "Umím rozpoznávat taktiky protistrany a umím na ně reagovat",
+      "Vím, co jsou má slabá a silná místa, a nenechám se zahnat do kouta",
+      "Vím, jak reagovat na protinávrh a jak se bránit nátlaku",
+      "Umím efektivně jednat o ceně a zbytečně neustupovat"
+    ],
+    "moduly": [
+      {
+        "nazev": "Příprava a strategie",
+        "body": [
+          "Příprava na vyjednávání krok za krokem, analýza protistrany, stanovení cílů",
+          "Tvorba robustní strategie pro složitá a komplikovaná jednání",
+          "Identifikace skutečných zájmů skrytých za pozicí protistrany",
+          "Systém a psychologie ústupků: jak správně reagovat na protinávrh",
+          "Kdy a jak si vybudovat vyjednávací „páku“ a ovládnout stůl",
+          "Tvrdé poziční vyjednávání a obrana proti němu"
+        ]
+      },
+      {
+        "nazev": "Psychologie vyjednávání",
+        "body": [
+          "Meze lidské racionality a fungování naší mysli, systém rychlý a pomalý",
+          "Základní heuristiky a kognitivní biasy a jejich využití k dosažení dohod",
+          "Práce s emocemi a jejich využití za jednacím stolem",
+          "Ohýbání reality, kotvení a konfirmační zkreslení v praxi",
+          "Psychologie ústupků: proč zbytečně ustupujeme a jak se tomu vyhnout",
+          "Čtení informací „mezi řádky“ a dalších neverbálních signálů protistrany"
+        ]
+      },
+      {
+        "nazev": "Metody vyjednávání a taktiky",
+        "body": [
+          "Obrana proti tvrdým taktikám, nátlaku a manipulaci",
+          "Techniky FBI a Harvardu pro překonání patových situací",
+          "Způsoby vyjednávání s lidmi, kteří zdánlivě vyjednávat nechtějí",
+          "Zvládání agresivity a osobních útoků s nadhledem a klidem",
+          "Principiální vyjednávání: jak zarámovat situaci ve svůj prospěch",
+          "Technika svěráku, fait accompli, zvládání slepých uliček a další techniky"
+        ]
+      },
+      {
+        "nazev": "Simulace a rozbory",
+        "body": [
+          "Intenzivní role-play a trénink reálných situací v byznysu i každodenním životě",
+          "Simulace na míru vašemu oboru a tématům, která vás pálí",
+          "Detailní rozbor vašeho postupu",
+          "Formulace účinnější strategie a doporučení pro vaše příští vyjednávání",
+          "Testování vašich reakcí pod tlakem a s omezenými informacemi",
+          "Korekce taktiky v reálném čase pro maximalizaci finančního výsledku"
+        ]
+      }
+    ],
+    "prakticke": [
+      "2–3 dny dle rozsahu",
+      "U vás ve firmě nebo v externím prostředí",
+      "Obsah přizpůsobený odvětví a rolím",
+      "Simulace z vašeho prostředí",
+      "8–16 účastníků"
+    ],
+    "ziskate": [
+      "Tým vyjednává s jednotnou metodikou",
+      "Měřitelné zlepšení obchodních podmínek",
+      "Materiály a nástroje pro denní praxi",
+      "Možnost navazujícího follow-up tréninku"
+    ],
+    "cta": "Poptat firemní trénink"
+  },
+  {
+    "slug": "vyjednavani-o-cenach",
+    "nazev": "Cenová jednání a obrana proti tlaku",
+    "forma": "Firemní trénink",
+    "kratky": "Cenová jednání",
+    "foto": "vyjednavani.jpg",
+    "alt": "Jednací stůl při cenovém vyjednávání",
+    "pozice": "50% 45%",
+    "perex": "Trénink zaměřený na náročná cenová vyjednávání.",
+    "texty": [
+      "Po tréninku budete umět obstát v napjatém cenovém vyjednávání, prosadit svou cenu, a přitom udržet dlouhodobé vztahy se zákazníky a dodavateli."
+    ],
+    "temata": "Kotvení, kontrola ústupků, práce s cenovým tlakem, harvardské vyjednávání",
+    "pro_koho": "Pro každého, kdo pravidelně vyjednává o ceně – na straně nákupu i prodeje.",
+    "delka": "2–3 dny",
+    "cena": "od 137 000 Kč",
+    "skupina": "max. 16 účastníků",
+    "zmeny": [
+      "Znám zásady cenového vyjednávání a umím je použít v praxi",
+      "Umím efektivně smlouvat o ceně a klást své požadavky",
+      "Vím, jak reagovat na protinávrh a bránit se nátlaku",
+      "Nedělám zbytečné ústupky, ustupuji chytře a promyšleně",
+      "Metodu „pokus – omyl“ jsem nahradil jasnou a promyšlenou strategií",
+      "Získávám maximum z každého vyjednávání"
+    ],
+    "moduly": [
+      {
+        "nazev": "Cenová příprava a cenový návrh",
+        "body": [
+          "Jak a kdy navrhovat cenu",
+          "Jak reagovat na protinávrh",
+          "Odblokování pozičního vyjednávání",
+          "Zvládání patových situací"
+        ]
+      },
+      {
+        "nazev": "Kotvení a framing",
+        "body": [
+          "Jak ovlivnit vnímání ceny dříve, než padne první číslo",
+          "Zásady kotvení: jak vytvořit kotvu a kdy ji použít",
+          "Kdy mlčet a kdy dát na stůl svůj požadavek",
+          "Jak se nenechat zahnat do kouta ultimáty"
+        ]
+      },
+      {
+        "nazev": "Řízení ústupků",
+        "body": [
+          "Jak nepodlehnout cenovému tlaku",
+          "Psychologie ústupků: proč ustupujeme a jak s tím přestat",
+          "10 zásad profesionálního ústupku včetně nácviku (kdy, jak, o kolik ustupovat)",
+          "Techniky smlouvání a obrany proti nátlaku a manipulaci"
+        ]
+      },
+      {
+        "nazev": "Zaměření simulací",
+        "body": [
+          "Reálné situace pod tlakem",
+          "Jak získat zákazníky jinak než slevou",
+          "Navrhování ceny, kotvení, psychologie ústupků a práce s ústupky",
+          "Přesunování pozornosti od ceny k přínosu, hodnotě a minimalizaci rizik"
+        ]
+      }
+    ],
+    "prakticke": [
+      "2–3 dny dle domluvy s klientem",
+      "Důraz na praktické simulace",
+      "Rozbory reálných cenových vyjednávání",
+      "Max. 16 účastníků"
+    ],
+    "ziskate": [
+      "Lepší ceny a podmínky od prvního jednání",
+      "Kontrola nad cenovými ústupky",
+      "Jistota v cenových diskusích",
+      "Checklisty pro cenová vyjednávání"
+    ],
+    "cta": "Poptat kurz"
+  },
+  {
+    "slug": "krizove-vyjednavani",
+    "nazev": "Strategické a krizové vyjednávání pro management",
+    "forma": "Firemní trénink",
+    "kratky": "Krizové vyjednávání",
+    "foto": "reference.jpg",
+    "alt": "Ondřej Vojáček u jednacího stolu",
+    "pozice": "50% 40%",
+    "perex": "Trénink, kde se naučíte udržet si nadhled a překonat i to nejtvrdší „NE“.",
+    "texty": [
+      "Provedu vás od základů psychologie ovlivňování a ovládnutí emocí po deeskalaci konfliktů pod extrémním tlakem. Tento trénink je unikátním spojením taktik FBI, harvardských principů a systemického výcviku. Naučíte se zablokovanou situaci přerámovat a vystavět protistraně „zlatý most“ k dohodě, aniž byste ustoupili ze svých cílů.",
+      "Po tréninku budete umět obstát ve vyhroceném konfliktu, prolomit dlouhodobý nesouhlas, udržet si mentální nadhled a odstup a dospět k výhodné dohodě i se zcela neústupným partnerem."
+    ],
+    "temata": "Extrémní tlak, krizová vyjednávání a deeskalace",
+    "pro_koho": "Pro lídry a top management, kteří řeší patové situace a jednání s obtížnými partnery.",
+    "delka": "1–2 dny",
+    "cena": "od 144 000 Kč",
+    "skupina": "prezenčně či online",
+    "zmeny": [
+      "Znám spolehlivou strategii a umím ji pod tlakem použít v praxi",
+      "Umím efektivně odrážet agresi a kontrolovat emoce (své i oponenta)",
+      "Vím, jak reagovat na neústupnost a bránit se manipulativnímu nátlaku",
+      "Nedělám zbytečné kompromisy, k dohodě vedu protistranu promyšleně",
+      "Metodu „pokus – omyl“ jsem nahradil psychologickou jistotou",
+      "Získávám maximum z každého jednání, aniž bych pálil mosty a poškodil vztahy"
+    ],
+    "moduly": [
+      {
+        "nazev": "Mentální odstup a příprava",
+        "body": [
+          "Jak nebrat věci osobně a využít techniku „odchodu na balkón“",
+          "Ovládnutí vlastního ega, stresu a emocí ve vyhrocené situaci",
+          "Identifikace skrytých pastí a neférových triků protistrany",
+          "Analýza mocenských struktur (kdo skutečně drží páku)"
+        ]
+      },
+      {
+        "nazev": "Deeskalace a FBI empatie",
+        "body": [
+          "Jak se postavit na stranu oponenta, aniž byste s ním souhlasili",
+          "Taktická empatie: využití zrcadlení a kalibrovaných otázek",
+          "Jak odzbrojit agresivitu nasloucháním a zpomalením tempa",
+          "Uvolnění napětí a vytvoření prostoru pro konstruktivní dialog"
+        ]
+      },
+      {
+        "nazev": "Změna hry a přerámování",
+        "body": [
+          "Jak odmítnout jejich pozici a zjistit jejich skryté zájmy",
+          "Techniky pro převedení protistrany z útoku ke spolupráci",
+          "Práce s BATNA (nejlepší alternativou) jako skrytou silou a tvorba páky",
+          "Jak donutit druhou stranu, aby začala řešit váš problém"
+        ]
+      },
+      {
+        "nazev": "Zlatý most k dohodě (simulace)",
+        "body": [
+          "Intenzivní nácvik pod tlakem (simulace krizových momentů), role-play",
+          "Jak oponentovi usnadnit souhlas a pomoci mu zachovat si tvář",
+          "Zvládání ultimát a situací typu „ber, nebo nech ležet“",
+          "Odolávání časovému tlaku a neférovým deadlinům"
+        ]
+      }
+    ],
+    "prakticke": [
+      "Rozsah dle potřeby (typicky 1–2 dny intenzivní práce)",
+      "Prezenčně (ve vašich nebo mých prostorách) či online",
+      "Plně zaměřeno na vaše krizové scénáře a aktuální konflikty",
+      "Naprostá diskrétnost a maximální ochrana informací"
+    ],
+    "ziskate": [
+      "Půjdete do krizových jednání s jasným plánem a klidem",
+      "Získáte absolutní kontrolu nad průběhem i vlastními emocemi",
+      "Obrovské sebevědomí podložené tvrdou psychologickou průpravou",
+      "Schopnost otočit prohrávající hru a zachránit milionové ztráty"
+    ],
+    "cta": "Poptat trénink"
+  },
+  {
+    "slug": "individualni-trenink",
+    "nazev": "Individuální trénink",
+    "forma": "Individuální trénink",
+    "kratky": "Individuální trénink",
+    "foto": "portret.jpg",
+    "alt": "Portrét Ondřeje Vojáčka",
+    "pozice": "50% 25%",
+    "perex": "Příprava šitá na míru. Vyjednávání je proces s jasnými pravidly a postupy, které jsou ověřené a dovedou vás k požadovanému výsledku. Já je znám, používám a vás je naučím.",
+    "texty": [
+      "Osvojíte si postupy podle Harvardu, FBI a Yale University. Trénink je ušitý na míru přesně pro vás. Většinou je rozložen do 3 odpoledních bloků během několika týdnů nebo měsíců.",
+      "První den sedíme spolu. Rozebíráme situace, které často řešíte, jak k nim správně přistupovat, a propojíme je s psychologií a strategií vyjednávání. Ukážeme si různá řešení ve „světě“ harvardského a FBI vyjednávání.",
+      "Druhý a třetí den už vyjednáváte: na každý den vás spojím do dvojice s dalším účastníkem. Vyberu toho, kdo pro vás bude opravdu „tvrdý oříšek“ a otestuje vaše citlivá místa. Ladíme váš přístup a vaše dovednosti rostou každou další simulací a rozborem."
+    ],
+    "temata": null,
+    "pro_koho": "Pro špičky z byznysu nebo ty, kteří chtějí individuální přístup. Tréninkem prošli CEO, top manažeři, jednatelé, majitelé firem i freelanceři.",
+    "delka": "Na míru",
+    "cena": "Cena na dotaz",
+    "skupina": "jen vy",
+    "zmeny": [
+      "Jdete do jednání s neprůstřelnou strategií a jasným plánem B",
+      "Získáte kontrolu nad procesem vyjednávání i vlastním egem",
+      "Nenecháte se zahnat do kouta ani tím nejtvrdším protivníkem",
+      "Vaše sebevědomí bude stát na důsledné přípravě a know-how",
+      "Dokážete prosadit své zájmy a otočit situaci, i když taháte za kratší konec",
+      "Osvojíte si myšlení a postupy nejlepších světových vyjednavačů"
+    ],
+    "moduly": [
+      {
+        "nazev": "Rozbor situace a audity",
+        "body": [
+          "Zásadní pravidla vyjednávání a jak je použít",
+          "Jak vyjednáváte vy: identifikace vašich silných a slabých míst",
+          "Posílení vašich silných míst a jejich využití jako taktické výhody",
+          "Identifikace a eliminace slabých míst, která vás ve vyjednávání brzdí"
+        ]
+      },
+      {
+        "nazev": "Strategie a scénáře",
+        "body": [
+          "Jak se připravovat a vytvořit robustní strategie pro složitá vyjednávání",
+          "Identifikace skutečných zájmů skrytých za pozicí protistrany",
+          "Techniky a strategie proti tvrdému pozičnímu vyjednávání",
+          "Psychologie a systém ústupků a protinávrhů a jejich trénink"
+        ]
+      },
+      {
+        "nazev": "Simulace klíčových momentů",
+        "body": [
+          "Trénink dovedností na simulacích vyjednávání",
+          "Okamžitý zpětný rozbor vašich vyjednávání a rozhodování",
+          "Ladění účinnější strategie, taktiky a argumentace",
+          "Testování vašich reakcí pod tlakem a s omezenými informacemi"
+        ]
+      },
+      {
+        "nazev": "Taktická podpora",
+        "body": [
+          "Konzultace na telefonu (hotline) v klíčových momentech vašeho jednání",
+          "Společná příprava „Shadow Negotiation“ (skryté vyjednávání za oponou)",
+          "Korekce taktiky v reálném čase pro maximalizaci finančního výsledku",
+          "Jistota bezchybného postupu a bezpečné odhalení taktických pastí protistrany"
+        ]
+      }
+    ],
+    "prakticke": [
+      "<b>Rozsah na míru:</b> typicky 3 odpolední bloky rozložené do několika týdnů",
+      "<b>Formát:</b> prezenčně v Černošicích nebo ve vašich prostorách",
+      "<b>Osobní garance:</b> pracuji s velmi omezeným počtem VIP klientů pro zajištění maximální kvality",
+      "<b>Časová flexibilita:</b> harmonogram ladíme striktně podle vašich časových možností"
+    ],
+    "ziskate": [
+      "<b>Okamžité výsledky:</b> dovednosti, které použijete hned u dalšího stolu",
+      "<b>Dlouhodobá podpora:</b> možnost navazujících konzultací a strategického mentoringu",
+      "<b>Know-how světové elity:</b> postupy podle Harvardu, FBI a Yale",
+      "<b>Jistotu:</b> už nikdy nebudete dohadovat kompromis naslepo"
+    ],
+    "cta": "Domluvit trénink"
+  }
+]
